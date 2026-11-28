@@ -1,449 +1,1241 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="ko" class="scroll-smooth">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Korea Up Close Studio | 콘텐츠 파이프라인 · K-컬처 앱 · 데일리 원샵</title>
-    <meta name="description" content="Korea Up Close Studio — 1년 수익화 콘텐츠 파이프라인, 무료 K-컬처 여행·드라마 앱(코리아 파켓, 케이드라마 프렌드), 그리고 데일리 원샵을 한곳에 모은 공식 브랜드 허브입니다.">
-    
-    <!-- SNS / 카카오톡 공유 시 표시되는 Open Graph 태그 -->
-    <meta property="og:type" content="website">
-    <meta property="og:title" content="Korea Up Close Studio | 공식 브랜드 허브">
-    <meta property="og:description" content="콘텐츠 파이프라인 · 코리아 파켓 & 케이드라마 프렌드 앱 · 데일리 원샵">
-    <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="Korea Up Close Studio">
-    <meta name="twitter:description" content="1년 수익화 콘텐츠 파이프라인 · K-컬처 웹/앱 스튜디오 · 데일리 원샵">
-
-    <!-- Tailwind CSS -->
+    <meta
+      name="description"
+      content="Korea Up Close Studio — 1년 수익화 콘텐츠 파이프라인, 무료 K-컬처 여행·드라마 앱(코리아 파켓, 케이드라마 프렌드), 그리고 데일리 원샵을 한곳에 모은 공식 브랜드 허브입니다."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Korea Up Close Studio | 공식 브랜드 허브" />
+    <meta
+      property="og:description"
+      content="1년 수익화 콘텐츠 파이프라인 · 코리아 파켓 & 케이드라마 프렌드 앱 · 데일리 원샵"
+    />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Korea Up Close Studio" />
+    <meta
+      name="twitter:description"
+      content="1년 수익화 콘텐츠 파이프라인 · K-컬처 웹/앱 스튜디오 · 데일리 원샵"
+    />
+    <link
+      rel="stylesheet"
+      as="style"
+      crossorigin
+      href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
     <script src="https://cdn.tailwindcss.com"></script>
-    <!-- Pretendard 폰트 -->
-    <link rel="stylesheet" as="style" crossorigin href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css" />
     <style>
-        body { font-family: 'Pretendard', -apple-system, BlinkMacSystemFont, system-ui, sans-serif; }
-        .glass-nav {
-            background: rgba(255, 255, 255, 0.88);
-            backdrop-filter: blur(14px);
+      body {
+        font-family: 'Pretendard', 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, system-ui, sans-serif;
+      }
+      h1, h2, h3 {
+        font-family: 'Plus Jakarta Sans', 'Pretendard', -apple-system, BlinkMacSystemFont, system-ui, sans-serif;
+      }
+      .font-mono {
+        font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      }
+      html {
+        scroll-padding-top: 4.5rem;
+      }
+      @media (prefers-reduced-motion: reduce) {
+        *, *::before, *::after {
+          animation-duration: 0.01ms !important;
+          animation-iteration-count: 1 !important;
+          transition-duration: 0.01ms !important;
+          scroll-behavior: auto !important;
         }
+      }
     </style>
-</head>
-<body class="bg-slate-50 text-slate-900 antialiased selection:bg-indigo-600 selection:text-white">
+  </head>
+  <body class="bg-[#F8F9FA] text-[#111318] antialiased selection:bg-[#1E40AF] selection:text-white">
+    <div class="min-h-screen flex flex-col">
+      <!-- 상단 네비게이션 (3-Zone Top Bar) -->
+      <header class="sticky top-0 z-50 w-full bg-[#F8F9FA]/90 backdrop-blur-md border-b border-slate-200">
+        <div class="max-w-6xl mx-auto px-6 h-16 flex items-center justify-between gap-8">
+          <a
+            href="#"
+            class="text-lg font-extrabold tracking-tight text-[#111318] whitespace-nowrap shrink-0 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#1E40AF] rounded-sm"
+          >
+            Korea Up Close Studio
+          </a>
 
-    <!-- 상단 네비게이션 -->
-    <header class="fixed top-0 w-full z-50 glass-nav border-b border-slate-200/80">
-        <div class="max-w-6xl mx-auto px-5 h-16 flex items-center justify-between">
-            <a href="#" class="text-lg md:text-xl font-extrabold tracking-tight text-slate-900 flex items-center gap-2.5">
-                <span class="w-3 h-3 rounded-full bg-gradient-to-tr from-indigo-600 to-emerald-500"></span>
-                <span>Korea Up Close <span class="text-indigo-600">Studio</span></span>
+          <nav aria-label="주 메뉴" class="hidden md:flex items-center gap-8 text-sm font-medium text-slate-600">
+            <a href="#pipeline" class="whitespace-nowrap shrink-0 py-1 hover:text-[#111318] underline-offset-4 hover:underline transition-colors">파이프라인</a>
+            <a href="#studio" class="whitespace-nowrap shrink-0 py-1 hover:text-[#111318] underline-offset-4 hover:underline transition-colors">앱 스튜디오</a>
+            <a href="#shop" class="whitespace-nowrap shrink-0 py-1 hover:text-[#111318] underline-offset-4 hover:underline transition-colors">데일리 원샵</a>
+            <a href="#contact" class="whitespace-nowrap shrink-0 py-1 hover:text-[#111318] underline-offset-4 hover:underline transition-colors">오시는 길</a>
+          </nav>
+
+          <div class="flex items-center gap-3 shrink-0">
+            <a
+              href="#contact"
+              class="hidden md:inline-flex items-center justify-center px-4 py-2 text-sm font-semibold text-white bg-[#111318] hover:bg-[#1E40AF] rounded-lg transition-colors whitespace-nowrap shrink-0"
+            >
+              비즈니스 문의
             </a>
-
-            <!-- PC 메뉴 -->
-            <nav class="hidden md:flex items-center gap-7 text-sm font-semibold text-slate-600">
-                <a href="#pipeline" class="hover:text-indigo-600 transition">수익화 파이프라인</a>
-                <a href="#studio" class="hover:text-violet-600 transition">웹·앱 프로덕트</a>
-                <a href="#shop" class="hover:text-emerald-600 transition">데일리 원샵</a>
-                <a href="#contact" class="px-4 py-2 rounded-full bg-slate-900 text-white hover:bg-indigo-600 transition">비즈니스 문의</a>
-            </nav>
-
-            <!-- 모바일 메뉴 버튼 -->
-            <button id="menu-btn" class="md:hidden p-2 text-slate-700" aria-label="메뉴 열기">
-                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/></svg>
+            <button
+              id="mobile-menu-btn"
+              type="button"
+              aria-expanded="false"
+              aria-label="메뉴 열기"
+              class="md:hidden inline-flex items-center justify-center w-11 h-11 rounded-lg text-slate-700 hover:bg-slate-200/70 transition-colors"
+            >
+              <svg id="menu-icon-open" class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16" />
+              </svg>
+              <svg id="menu-icon-close" class="w-5 h-5 hidden" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+              </svg>
             </button>
+          </div>
         </div>
 
-        <!-- 모바일 드롭다운 -->
-        <div id="mobile-menu" class="hidden md:hidden bg-white border-b border-slate-200 px-5 py-4 space-y-3 text-sm font-semibold">
-            <a href="#pipeline" class="block text-slate-700 hover:text-indigo-600">Axis 01. 1년 수익화 파이프라인</a>
-            <a href="#studio" class="block text-slate-700 hover:text-violet-600">Axis 02. 코리아 파켓 · 케이드라마 프렌드</a>
-            <a href="#shop" class="block text-slate-700 hover:text-emerald-600">Axis 03. 데일리 원샵</a>
-            <a href="#contact" class="block text-indigo-600">협업 및 비즈니스 문의</a>
-        </div>
-    </header>
+        <nav id="mobile-menu" aria-label="모바일 메뉴" class="hidden md:hidden bg-white border-b border-slate-200 px-6 py-4 space-y-1">
+          <a href="#pipeline" class="mobile-nav-link block py-2.5 text-sm font-semibold text-slate-700 hover:text-[#1E40AF]">파이프라인</a>
+          <a href="#studio" class="mobile-nav-link block py-2.5 text-sm font-semibold text-slate-700 hover:text-[#1E40AF]">앱 스튜디오</a>
+          <a href="#shop" class="mobile-nav-link block py-2.5 text-sm font-semibold text-slate-700 hover:text-[#1E40AF]">데일리 원샵</a>
+          <a href="#contact" class="mobile-nav-link block py-2.5 text-sm font-semibold text-slate-700 hover:text-[#1E40AF]">오시는 길</a>
+          <div class="pt-2 border-t border-slate-100">
+            <a href="#contact" class="mobile-nav-link block w-full text-center py-2.5 px-4 rounded-lg bg-[#111318] text-white text-sm font-semibold hover:bg-[#1E40AF]">
+              비즈니스 문의
+            </a>
+          </div>
+        </nav>
+      </header>
 
-    <!-- 히어로 섹션 -->
-    <section class="pt-32 pb-20 px-5">
-        <div class="max-w-5xl mx-auto text-center">
-            <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-indigo-50 border border-indigo-100 text-indigo-700 text-xs font-bold mb-6">
-                <span class="relative flex h-2 w-2">
-                    <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-indigo-400 opacity-75"></span>
-                    <span class="relative inline-flex rounded-full h-2 w-2 bg-indigo-600"></span>
-                </span>
-                KOREA UP CLOSE STUDIO · DAILY ONE HUB
-            </div>
-
-            <h1 class="text-4xl md:text-6xl font-extrabold tracking-tight text-slate-900 leading-tight mb-6">
-                콘텐츠로 연결하고,<br>
-                앱과 웹으로 구현하며,<br class="md:hidden">
-                <span class="text-transparent bg-clip-text bg-gradient-to-r from-indigo-600 via-violet-600 to-emerald-500">커머스로 완성합니다.</span>
-            </h1>
-
-            <p class="text-base md:text-lg text-slate-600 max-w-2xl mx-auto mb-10 leading-relaxed">
-                블로그·뉴스레터·숏폼을 잇는 <strong>1년 수익화 파이프라인</strong>, 전 세계 K-컬처 팬을 위한 무료 앱 <strong>코리아 파켓 &amp; 케이드라마 프렌드</strong>, 그리고 일상을 채우는 <strong>데일리 원샵</strong>까지 한곳에서 만나보세요.
-            </p>
-
-            <!-- 3대 축 빠른 이동 벤토 카드 -->
-            <div class="grid grid-cols-1 md:grid-cols-3 gap-4 text-left mt-10">
-                <a href="#pipeline" class="group p-6 rounded-2xl bg-white border border-slate-200 hover:border-indigo-400 hover:shadow-lg transition duration-300">
-                    <div class="flex items-center justify-between mb-2">
-                        <span class="text-xs font-bold text-indigo-600">AXIS 01 · MEDIA</span>
-                        <span class="text-xs font-semibold text-slate-400">8 Channels</span>
-                    </div>
-                    <h3 class="text-lg font-bold text-slate-900 group-hover:text-indigo-600 transition">1년 수익화 파이프라인 &rarr;</h3>
-                    <p class="text-sm text-slate-500 mt-1.5">블로그·뉴스레터·유튜브·인스타·틱톡·스레드·X 통합 허브</p>
-                </a>
-
-                <a href="#studio" class="group p-6 rounded-2xl bg-white border border-slate-200 hover:border-violet-400 hover:shadow-lg transition duration-300">
-                    <div class="flex items-center justify-between mb-2">
-                        <span class="text-xs font-bold text-violet-600">AXIS 02 · APP &amp; WEB</span>
-                        <span class="text-xs font-semibold text-slate-400">Google Play</span>
-                    </div>
-                    <h3 class="text-lg font-bold text-slate-900 group-hover:text-violet-600 transition">코리아 파켓 &amp; 케이드라마 프렌드 &rarr;</h3>
-                    <p class="text-sm text-slate-500 mt-1.5">오프라인·무료로 즐기는 글로벌 K-컬처 필수 앱 2종</p>
-                </a>
-
-                <a href="#shop" class="group p-6 rounded-2xl bg-white border border-slate-200 hover:border-emerald-400 hover:shadow-lg transition duration-300">
-                    <div class="flex items-center justify-between mb-2">
-                        <span class="text-xs font-bold text-emerald-600">AXIS 03 · COMMERCE</span>
-                        <span class="text-xs font-semibold text-slate-400">Daily One</span>
-                    </div>
-                    <h3 class="text-lg font-bold text-slate-900 group-hover:text-emerald-600 transition">데일리 원샵 &rarr;</h3>
-                    <p class="text-sm text-slate-500 mt-1.5">엄선된 라이프스타일·IT 아이템 큐레이션 스토어</p>
-                </a>
-            </div>
-        </div>
-    </section>
-
-    <!-- [축 1] 1년 수익화 콘텐츠 파이프라인 -->
-    <section id="pipeline" class="py-20 px-5 bg-white border-t border-slate-200">
-        <div class="max-w-6xl mx-auto">
-            <div class="flex flex-col md:flex-row md:items-end justify-between mb-12 gap-5">
+      <main class="flex-1">
+        <!-- 히어로 섹션 -->
+        <section class="pt-12 pb-16 md:pt-16 md:pb-20 px-6">
+          <div class="max-w-6xl mx-auto">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-stretch">
+              <div class="lg:col-span-6 flex flex-col justify-between py-2">
                 <div>
-                    <span class="text-indigo-600 font-bold text-sm tracking-wider uppercase">Axis 01 · Content Pipeline</span>
-                    <h2 class="text-3xl md:text-4xl font-extrabold text-slate-900 mt-2">1년 수익화 콘텐츠 파이프라인</h2>
-                    <p class="text-slate-600 mt-2">글로벌 K-컬처 콘텐츠와 국내 IT·커머스 인사이트를 8개의 채널로 유기적으로 연결합니다.</p>
+                  <p class="text-sm font-semibold text-[#1E40AF] tracking-tight mb-4">
+                    Korea Up Close · Daily One Hub
+                  </p>
+                  <h1
+                    class="font-extrabold tracking-tight text-[#111318] leading-[1.15] mb-6"
+                    style="font-size: clamp(2.25rem, 3.8vw, 3.35rem); text-wrap: balance;"
+                  >
+                    콘텐츠로 연결하고,<br />
+                    앱과 웹으로 구현하며,<br />
+                    커머스로 완성합니다.
+                  </h1>
+                  <p class="text-base md:text-lg text-slate-600 leading-relaxed max-w-xl mb-8">
+                    블로그·뉴스레터·숏폼을 잇는 <strong class="font-semibold text-[#111318]">1년 수익화 파이프라인</strong>,
+                    전 세계 K-컬처 팬을 위한 무료 오프라인 앱
+                    <strong class="font-semibold text-[#111318]">코리아 파켓 &amp; 케이드라마 프렌드</strong>,
+                    그리고 실용적인 라이프스타일을 제안하는 <strong class="font-semibold text-[#111318]">데일리 원샵</strong>의 공식 스튜디오 허브입니다.
+                  </p>
                 </div>
 
-                <!-- 1년 챌린지 자동 계산 위젯 -->
-                <div class="bg-slate-50 border border-slate-200 rounded-2xl p-4 min-w-[280px] shadow-sm">
-                    <div class="flex justify-between items-center text-xs font-bold mb-2">
-                        <span class="text-slate-700">🔥 1년 수익화 챌린지</span>
-                        <span id="challenge-status" class="text-indigo-600">계산 중...</span>
-                    </div>
-                    <div class="w-full bg-slate-200 rounded-full h-2.5 overflow-hidden">
-                        <div id="challenge-bar" class="bg-gradient-to-r from-indigo-600 to-emerald-500 h-2.5 rounded-full transition-all duration-700" style="width: 0%"></div>
-                    </div>
-                    <div class="flex justify-between text-[11px] text-slate-400 mt-1.5">
-                        <span id="challenge-start-label">시작일: 2026-10-11</span>
-                        <span id="challenge-percent">0%</span>
-                    </div>
+                <div class="flex flex-wrap items-center gap-4">
+                  <a
+                    href="#pipeline"
+                    class="inline-flex items-center gap-2 px-6 py-3 rounded-lg bg-[#111318] text-white text-sm font-semibold hover:bg-[#1E40AF] transition-colors whitespace-nowrap shrink-0"
+                  >
+                    <span>파이프라인 탐색하기</span>
+                    <span aria-hidden="true">&rarr;</span>
+                  </a>
+                  <a
+                    href="#studio"
+                    class="inline-flex items-center px-5 py-3 rounded-lg border border-slate-300 bg-white text-slate-800 text-sm font-semibold hover:border-slate-400 hover:bg-slate-50 transition-colors whitespace-nowrap shrink-0"
+                  >
+                    웹·앱 프로덕트 보기
+                  </a>
                 </div>
+              </div>
+
+              <div class="lg:col-span-6">
+                <div class="relative h-72 sm:h-96 lg:h-full min-h-[340px] rounded-2xl overflow-hidden border border-slate-200 bg-slate-900">
+                  <img
+                    src="./src/assets/images/hero_studio_workspace_1795856627804.jpg"
+                    alt="서울 도심이 보이는 모던한 디지털 크리에이티브 스튜디오 작업 공간"
+                    referrerpolicy="no-referrer"
+                    onerror="this.style.display='none'; this.nextElementSibling.classList.remove('hidden');"
+                    class="w-full h-full object-cover"
+                  />
+                  <div class="hidden w-full h-full flex flex-col items-center justify-center p-6 text-center bg-gradient-to-br from-slate-800 to-slate-950 text-slate-300">
+                    <span class="text-sm font-semibold">Korea Up Close Studio Workspace</span>
+                  </div>
+                  <div class="absolute inset-0 bg-gradient-to-t from-black/75 via-black/20 to-transparent pointer-events-none"></div>
+                  <div class="absolute bottom-5 left-5 right-5 flex items-end justify-between text-white">
+                    <div>
+                      <p class="text-xs font-medium text-white/80">Seoul Creative Hub</p>
+                      <p class="text-sm font-semibold">Media · Mobile Utilities · Commerce</p>
+                    </div>
+                    <span id="hero-challenge-status" class="font-mono text-xs tabular-nums text-white/85">계산 중...</span>
+                  </div>
+                </div>
+              </div>
             </div>
 
-            <!-- 1-A. 블로그 & 뉴스레터 (Deep Content) -->
-            <div class="mb-8">
-                <h3 class="text-xs font-bold text-slate-400 uppercase tracking-wider mb-4">✍️ 블로그 &amp; 뉴스레터 (Deep Content)</h3>
-                <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
-                    <!-- WordPress -->
-                    <a href="https://lovnpis.blog" target="_blank" rel="noopener noreferrer" class="group p-6 rounded-2xl bg-slate-50 border border-slate-200 hover:bg-blue-50/60 hover:border-blue-400 transition">
-                        <div class="flex items-center justify-between mb-3">
-                            <span class="px-2.5 py-1 rounded-lg bg-blue-100 text-blue-700 text-xs font-extrabold">WordPress</span>
-                            <span class="text-xs text-slate-400 group-hover:text-blue-600 transition">lovnpis.blog ↗</span>
-                        </div>
-                        <h4 class="font-bold text-lg text-slate-900">메인 블로그</h4>
-                        <p class="text-sm text-slate-600 mt-1">K-컬처 심층 가이드, 앱 소개 및 글로벌 아카이브</p>
-                    </a>
-
-                    <!-- Substack -->
-                    <a href="https://lovnpis67.substack.com" target="_blank" rel="noopener noreferrer" class="group p-6 rounded-2xl bg-slate-50 border border-slate-200 hover:bg-orange-50/60 hover:border-orange-400 transition">
-                        <div class="flex items-center justify-between mb-3">
-                            <span class="px-2.5 py-1 rounded-lg bg-orange-100 text-orange-700 text-xs font-extrabold">Substack</span>
-                            <span class="text-xs text-slate-400 group-hover:text-orange-600 transition">구독하기 ↗</span>
-                        </div>
-                        <h4 class="font-bold text-lg text-slate-900">뉴스레터</h4>
-                        <p class="text-sm text-slate-600 mt-1">구독자 이메일로 직접 전하는 Korea Up Close 인사이트</p>
-                    </a>
-
-                    <!-- Naver Blog -->
-                    <a href="https://blog.naver.com/sksll" target="_blank" rel="noopener noreferrer" class="group p-6 rounded-2xl bg-slate-50 border border-slate-200 hover:bg-green-50/60 hover:border-green-400 transition">
-                        <div class="flex items-center justify-between mb-3">
-                            <span class="px-2.5 py-1 rounded-lg bg-green-100 text-green-700 text-xs font-extrabold">Naver Blog</span>
-                            <span class="text-xs text-slate-400 group-hover:text-green-600 transition">방문하기 ↗</span>
-                        </div>
-                        <h4 class="font-bold text-lg text-slate-900">네이버 블로그</h4>
-                        <p class="text-sm text-slate-600 mt-1">국내 IT 트렌드, 스마트스토어·커머스 리뷰 및 정보</p>
-                    </a>
+            <!-- 4-Column 스튜디오 인덱스 스트립 -->
+            <div class="mt-12 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 border border-slate-200 rounded-xl bg-white divide-y sm:divide-y-0 sm:divide-x divide-slate-200 overflow-hidden">
+              <a href="#pipeline" class="group p-5 hover:bg-slate-50 transition-colors">
+                <div class="flex items-center justify-between text-xs text-slate-500 mb-1.5">
+                  <span>Axis 01 · Media</span>
+                  <span class="font-mono tabular-nums">8 Channels</span>
                 </div>
+                <p class="text-base font-bold text-[#111318] group-hover:text-[#1E40AF] transition-colors">1년 수익화 파이프라인</p>
+                <p class="text-xs text-slate-500 mt-1">블로그·뉴스레터·숏폼 통합 허브</p>
+              </a>
+
+              <a href="#studio" class="group p-5 hover:bg-slate-50 transition-colors">
+                <div class="flex items-center justify-between text-xs text-slate-500 mb-1.5">
+                  <span>Axis 02 · App &amp; Web</span>
+                  <span class="font-mono tabular-nums">Google Play</span>
+                </div>
+                <p class="text-base font-bold text-[#111318] group-hover:text-[#1E40AF] transition-colors">K-컬처 무료 앱 2종</p>
+                <p class="text-xs text-slate-500 mt-1">코리아 파켓 · 케이드라마 프렌드</p>
+              </a>
+
+              <a href="#pipeline" class="group p-5 hover:bg-slate-50 transition-colors">
+                <div class="flex items-center justify-between text-xs text-slate-500 mb-1.5">
+                  <span>Annual Challenge</span>
+                  <span id="strip-challenge-percent" class="font-mono tabular-nums">0%</span>
+                </div>
+                <p id="strip-challenge-status" class="text-base font-bold text-[#111318] font-mono tabular-nums group-hover:text-[#1E40AF] transition-colors">Day 1 / 365</p>
+                <p class="text-xs text-slate-500 mt-1 font-mono tabular-nums">시작일 2026-10-11</p>
+              </a>
+
+              <a href="#shop" class="group p-5 hover:bg-slate-50 transition-colors">
+                <div class="flex items-center justify-between text-xs text-slate-500 mb-1.5">
+                  <span>Axis 03 · Commerce</span>
+                  <span class="font-mono tabular-nums">Naver Store</span>
+                </div>
+                <p class="text-base font-bold text-[#111318] group-hover:text-[#1E40AF] transition-colors">데일리 원샵</p>
+                <p class="text-xs text-slate-500 mt-1">엄선된 라이프스타일·IT 큐레이션</p>
+              </a>
+            </div>
+          </div>
+        </section>
+
+        <!-- [축 1] 1년 수익화 콘텐츠 파이프라인 -->
+        <section id="pipeline" class="py-20 px-6 bg-white border-t border-slate-200">
+          <div class="max-w-6xl mx-auto">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start mb-12">
+              <div class="lg:col-span-7">
+                <p class="text-sm font-semibold text-[#1E40AF] mb-2">01. Content Pipeline</p>
+                <h2 class="text-2xl md:text-4xl font-extrabold tracking-tight text-[#111318]" style="text-wrap: balance;">
+                  1년 수익화 콘텐츠 파이프라인
+                </h2>
+                <p class="text-slate-600 mt-3 text-base leading-relaxed max-w-2xl">
+                  글로벌 K-컬처 콘텐츠와 국내 IT·커머스 인사이트를 8개의 채널로 유기적으로 연결해 지속 가능한 제작과 배포 루틴을 운영합니다.
+                </p>
+              </div>
+
+              <!-- 1년 챌린지 진행률 & 마일스톤 -->
+              <div class="lg:col-span-5 bg-[#F8F9FA] border border-slate-200 rounded-xl p-5">
+                <div class="flex items-center justify-between text-xs font-semibold text-slate-500 mb-2">
+                  <span>1년 수익화 챌린지 진행률</span>
+                  <span id="challenge-status" class="font-mono tabular-nums text-[#1E40AF]">계산 중...</span>
+                </div>
+                <div class="w-full h-2 bg-slate-200 rounded-full overflow-hidden mb-2.5">
+                  <div id="challenge-bar" class="h-full bg-[#1E40AF] rounded-full transition-all duration-500" style="width: 5%"></div>
+                </div>
+                <div class="flex items-center justify-between text-xs text-slate-500 font-mono tabular-nums mb-4">
+                  <span>시작일 2026-10-11</span>
+                  <span id="challenge-percent">0%</span>
+                </div>
+
+                <div class="pt-3 border-t border-slate-200">
+                  <div id="milestone-tabs" class="grid grid-cols-4 gap-1 p-1 bg-slate-200/70 rounded-lg mb-3">
+                    <button type="button" data-phase="0" class="phase-btn py-1.5 px-2 text-xs font-semibold rounded-md bg-white text-[#111318] shadow-xs whitespace-nowrap truncate">Phase 01</button>
+                    <button type="button" data-phase="1" class="phase-btn py-1.5 px-2 text-xs font-semibold rounded-md text-slate-600 hover:text-[#111318] whitespace-nowrap truncate">Phase 02</button>
+                    <button type="button" data-phase="2" class="phase-btn py-1.5 px-2 text-xs font-semibold rounded-md text-slate-600 hover:text-[#111318] whitespace-nowrap truncate">Phase 03</button>
+                    <button type="button" data-phase="3" class="phase-btn py-1.5 px-2 text-xs font-semibold rounded-md text-slate-600 hover:text-[#111318] whitespace-nowrap truncate">Phase 04</button>
+                  </div>
+                  <div class="flex items-baseline justify-between gap-2 text-xs text-slate-500 mb-1">
+                    <span id="milestone-title" class="font-semibold text-[#111318]">8채널 콘텐츠 파이프라인 정착</span>
+                    <span id="milestone-range" class="font-mono tabular-nums shrink-0">Day 01 – 90</span>
+                  </div>
+                  <p id="milestone-summary" class="text-xs text-slate-600 leading-relaxed">
+                    블로그·뉴스레터 기반 딥 콘텐츠 생산과 5대 숏폼·SNS 자동 배포 루틴을 구축합니다.
+                  </p>
+                </div>
+              </div>
             </div>
 
-            <!-- 1-B. 쇼츠 · 릴스 · SNS (Short-form & Social) -->
-            <div>
-                <h3 class="text-xs font-bold text-slate-400 uppercase tracking-wider mb-4">🎬 쇼츠 · 릴스 · SNS (Short-Form &amp; Social)</h3>
-                <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-3.5">
-                    <!-- YouTube -->
-                    <a href="https://www.youtube.com/@koreaupclose_kr" target="_blank" rel="noopener noreferrer" class="p-5 rounded-2xl bg-slate-50 border border-slate-200 hover:bg-red-50/60 hover:border-red-400 transition group">
-                        <div class="w-10 h-10 rounded-xl bg-red-100 text-red-600 flex items-center justify-center font-black text-base mb-3">▶</div>
-                        <div class="font-bold text-slate-900 group-hover:text-red-600 transition">YouTube</div>
-                        <div class="text-xs text-slate-500 mt-0.5 truncate">@koreaupclose_kr</div>
-                    </a>
-
-                    <!-- Instagram -->
-                    <a href="https://www.instagram.com/korea.upclose" target="_blank" rel="noopener noreferrer" class="p-5 rounded-2xl bg-slate-50 border border-slate-200 hover:bg-pink-50/60 hover:border-pink-400 transition group">
-                        <div class="w-10 h-10 rounded-xl bg-pink-100 text-pink-600 flex items-center justify-center font-black text-base mb-3">◎</div>
-                        <div class="font-bold text-slate-900 group-hover:text-pink-600 transition">Instagram</div>
-                        <div class="text-xs text-slate-500 mt-0.5 truncate">@korea.upclose</div>
-                    </a>
-
-                    <!-- TikTok -->
-                    <a href="https://www.tiktok.com/@korea.upclose" target="_blank" rel="noopener noreferrer" class="p-5 rounded-2xl bg-slate-50 border border-slate-200 hover:bg-cyan-50/60 hover:border-cyan-400 transition group">
-                        <div class="w-10 h-10 rounded-xl bg-slate-900 text-white flex items-center justify-center font-black text-base mb-3">♪</div>
-                        <div class="font-bold text-slate-900 group-hover:text-cyan-700 transition">TikTok</div>
-                        <div class="text-xs text-slate-500 mt-0.5 truncate">@korea.upclose</div>
-                    </a>
-
-                    <!-- Threads -->
-                    <a href="https://www.threads.com/@korea.upclose" target="_blank" rel="noopener noreferrer" class="p-5 rounded-2xl bg-slate-50 border border-slate-200 hover:bg-slate-200/60 hover:border-slate-500 transition group">
-                        <div class="w-10 h-10 rounded-xl bg-slate-200 text-slate-900 flex items-center justify-center font-black text-base mb-3">@</div>
-                        <div class="font-bold text-slate-900">Threads</div>
-                        <div class="text-xs text-slate-500 mt-0.5 truncate">@korea.upclose</div>
-                    </a>
-
-                    <!-- X (Twitter) -->
-                    <a href="https://x.com/brier00" target="_blank" rel="noopener noreferrer" class="p-5 rounded-2xl bg-slate-50 border border-slate-200 hover:bg-slate-200/60 hover:border-slate-500 transition group col-span-2 sm:col-span-1">
-                        <div class="w-10 h-10 rounded-xl bg-slate-900 text-white flex items-center justify-center font-black text-base mb-3">𝕏</div>
-                        <div class="font-bold text-slate-900">X (Twitter)</div>
-                        <div class="text-xs text-slate-500 mt-0.5 truncate">@brier00</div>
-                    </a>
-                </div>
+            <!-- 채널 필터 탭 -->
+            <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 mb-8 pb-4 border-b border-slate-200">
+              <div role="tablist" aria-label="콘텐츠 채널 분류" class="inline-flex items-center gap-1 p-1 bg-slate-100 rounded-lg self-start">
+                <button type="button" data-filter="all" class="filter-btn px-3.5 py-2 text-xs font-semibold rounded-md bg-white text-[#111318] shadow-xs whitespace-nowrap shrink-0">
+                  전체 채널 <span class="font-mono tabular-nums text-slate-400 ml-0.5">8</span>
+                </button>
+                <button type="button" data-filter="deep" class="filter-btn px-3.5 py-2 text-xs font-semibold rounded-md text-slate-600 hover:text-[#111318] whitespace-nowrap shrink-0">
+                  블로그 · 뉴스레터 <span class="font-mono tabular-nums text-slate-400 ml-0.5">3</span>
+                </button>
+                <button type="button" data-filter="social" class="filter-btn px-3.5 py-2 text-xs font-semibold rounded-md text-slate-600 hover:text-[#111318] whitespace-nowrap shrink-0">
+                  쇼츠 · 릴스 · SNS <span class="font-mono tabular-nums text-slate-400 ml-0.5">5</span>
+                </button>
+              </div>
+              <p id="channel-count-label" class="text-xs text-slate-500 font-mono tabular-nums">표시 중인 채널 8 / 8</p>
             </div>
-        </div>
-    </section>
 
-    <!-- [축 2] 웹·앱 프로덕트 스튜디오 -->
-    <section id="studio" class="py-20 px-5 bg-slate-900 text-white">
-        <div class="max-w-6xl mx-auto">
+            <!-- 8개 미디어 채널 벤토 그리드 -->
+            <div id="channels-grid" class="grid grid-cols-1 md:grid-cols-12 gap-4">
+              <a href="https://lovnpis.blog" target="_blank" rel="noopener noreferrer" data-category="deep" data-featured="true" class="channel-card md:col-span-6 group flex flex-col justify-between p-6 rounded-xl border border-slate-200 bg-[#F8F9FA] hover:bg-white hover:border-[#1E40AF] transition-colors">
+                <div>
+                  <div class="flex items-center justify-between gap-2 text-xs text-slate-500 mb-3">
+                    <div class="flex items-center gap-1.5 min-w-0">
+                      <span class="font-mono tabular-nums font-semibold text-[#111318]">01</span>
+                      <span aria-hidden="true">·</span>
+                      <span class="font-semibold text-[#1E40AF]">WordPress</span>
+                      <span aria-hidden="true">·</span>
+                      <span class="truncate">Deep Content</span>
+                    </div>
+                    <span class="text-slate-400 group-hover:text-[#1E40AF] shrink-0">↗</span>
+                  </div>
+                  <h3 class="text-lg font-bold text-[#111318] group-hover:text-[#1E40AF] transition-colors">메인 블로그 아카이브</h3>
+                  <p class="text-sm text-slate-600 mt-1.5 leading-relaxed">K-컬처 심층 가이드, 자체 제작 앱 사용 설명서, 글로벌 독자를 위한 한국 문화 아카이브를 발행합니다.</p>
+                </div>
+                <div class="mt-5 pt-3 border-t border-slate-200/80 flex items-center justify-between text-xs">
+                  <span class="font-mono text-slate-500 truncate max-w-[65%]">lovnpis.blog</span>
+                  <span class="font-semibold text-[#111318] group-hover:text-[#1E40AF] whitespace-nowrap shrink-0">아카이브 방문</span>
+                </div>
+              </a>
+
+              <a href="https://lovnpis67.substack.com" target="_blank" rel="noopener noreferrer" data-category="deep" class="channel-card md:col-span-3 group flex flex-col justify-between p-6 rounded-xl border border-slate-200 bg-[#F8F9FA] hover:bg-white hover:border-[#1E40AF] transition-colors">
+                <div>
+                  <div class="flex items-center justify-between gap-2 text-xs text-slate-500 mb-3">
+                    <div class="flex items-center gap-1.5 min-w-0">
+                      <span class="font-mono tabular-nums font-semibold text-[#111318]">02</span>
+                      <span aria-hidden="true">·</span>
+                      <span class="font-semibold text-[#1E40AF]">Substack</span>
+                      <span aria-hidden="true">·</span>
+                      <span class="truncate">Newsletter</span>
+                    </div>
+                    <span class="text-slate-400 group-hover:text-[#1E40AF] shrink-0">↗</span>
+                  </div>
+                  <h3 class="text-lg font-bold text-[#111318] group-hover:text-[#1E40AF] transition-colors">Korea Up Close 뉴스레터</h3>
+                  <p class="text-sm text-slate-600 mt-1.5 leading-relaxed">구독자 이메일로 직접 전하는 한국 현지 트렌드와 프로젝트 비하인드 인사이트 리포트입니다.</p>
+                </div>
+                <div class="mt-5 pt-3 border-t border-slate-200/80 flex items-center justify-between text-xs">
+                  <span class="font-mono text-slate-500 truncate max-w-[65%]">lovnpis67.substack.com</span>
+                  <span class="font-semibold text-[#111318] group-hover:text-[#1E40AF] whitespace-nowrap shrink-0">뉴스레터 구독</span>
+                </div>
+              </a>
+
+              <a href="https://blog.naver.com/sksll" target="_blank" rel="noopener noreferrer" data-category="deep" class="channel-card md:col-span-3 group flex flex-col justify-between p-6 rounded-xl border border-slate-200 bg-[#F8F9FA] hover:bg-white hover:border-[#1E40AF] transition-colors">
+                <div>
+                  <div class="flex items-center justify-between gap-2 text-xs text-slate-500 mb-3">
+                    <div class="flex items-center gap-1.5 min-w-0">
+                      <span class="font-mono tabular-nums font-semibold text-[#111318]">03</span>
+                      <span aria-hidden="true">·</span>
+                      <span class="font-semibold text-[#1E40AF]">Naver Blog</span>
+                      <span aria-hidden="true">·</span>
+                      <span class="truncate">Domestic Review</span>
+                    </div>
+                    <span class="text-slate-400 group-hover:text-[#1E40AF] shrink-0">↗</span>
+                  </div>
+                  <h3 class="text-lg font-bold text-[#111318] group-hover:text-[#1E40AF] transition-colors">국내 IT · 커머스 리뷰</h3>
+                  <p class="text-sm text-slate-600 mt-1.5 leading-relaxed">국내 IT 기기, 실사용 리뷰, 스마트스토어 데일리 원샵 큐레이션 정보를 기록합니다.</p>
+                </div>
+                <div class="mt-5 pt-3 border-t border-slate-200/80 flex items-center justify-between text-xs">
+                  <span class="font-mono text-slate-500 truncate max-w-[65%]">blog.naver.com/sksll</span>
+                  <span class="font-semibold text-[#111318] group-hover:text-[#1E40AF] whitespace-nowrap shrink-0">블로그 보기</span>
+                </div>
+              </a>
+
+              <a href="https://www.youtube.com/@koreaupclose_kr" target="_blank" rel="noopener noreferrer" data-category="social" class="channel-card md:col-span-4 lg:col-span-3 group flex flex-col justify-between p-6 rounded-xl border border-slate-200 bg-[#F8F9FA] hover:bg-white hover:border-[#1E40AF] transition-colors">
+                <div>
+                  <div class="flex items-center justify-between gap-2 text-xs text-slate-500 mb-3">
+                    <div class="flex items-center gap-1.5 min-w-0">
+                      <span class="font-mono tabular-nums font-semibold text-[#111318]">04</span>
+                      <span aria-hidden="true">·</span>
+                      <span class="font-semibold text-[#1E40AF]">YouTube</span>
+                      <span aria-hidden="true">·</span>
+                      <span class="truncate">Video</span>
+                    </div>
+                    <span class="text-slate-400 group-hover:text-[#1E40AF] shrink-0">↗</span>
+                  </div>
+                  <h3 class="text-lg font-bold text-[#111318] group-hover:text-[#1E40AF] transition-colors">YouTube 쇼츠 · 영상</h3>
+                  <p class="text-sm text-slate-600 mt-1.5 leading-relaxed">한국 일상, 여행 팁, K-컬처 현장 에피소드를 영상으로 전달합니다.</p>
+                </div>
+                <div class="mt-5 pt-3 border-t border-slate-200/80 flex items-center justify-between text-xs">
+                  <span class="font-mono text-slate-500 truncate max-w-[65%]">@koreaupclose_kr</span>
+                  <span class="font-semibold text-[#111318] group-hover:text-[#1E40AF] whitespace-nowrap shrink-0">채널 이동</span>
+                </div>
+              </a>
+
+              <a href="https://www.instagram.com/korea.upclose" target="_blank" rel="noopener noreferrer" data-category="social" class="channel-card md:col-span-4 lg:col-span-3 group flex flex-col justify-between p-6 rounded-xl border border-slate-200 bg-[#F8F9FA] hover:bg-white hover:border-[#1E40AF] transition-colors">
+                <div>
+                  <div class="flex items-center justify-between gap-2 text-xs text-slate-500 mb-3">
+                    <div class="flex items-center gap-1.5 min-w-0">
+                      <span class="font-mono tabular-nums font-semibold text-[#111318]">05</span>
+                      <span aria-hidden="true">·</span>
+                      <span class="font-semibold text-[#1E40AF]">Instagram</span>
+                      <span aria-hidden="true">·</span>
+                      <span class="truncate">Visual</span>
+                    </div>
+                    <span class="text-slate-400 group-hover:text-[#1E40AF] shrink-0">↗</span>
+                  </div>
+                  <h3 class="text-lg font-bold text-[#111318] group-hover:text-[#1E40AF] transition-colors">Instagram 릴스 · 피드</h3>
+                  <p class="text-sm text-slate-600 mt-1.5 leading-relaxed">서울의 공간, 음식, 제품 큐레이션을 시각적 피드와 릴스로 공유합니다.</p>
+                </div>
+                <div class="mt-5 pt-3 border-t border-slate-200/80 flex items-center justify-between text-xs">
+                  <span class="font-mono text-slate-500 truncate max-w-[65%]">@korea.upclose</span>
+                  <span class="font-semibold text-[#111318] group-hover:text-[#1E40AF] whitespace-nowrap shrink-0">계정 이동</span>
+                </div>
+              </a>
+
+              <a href="https://www.tiktok.com/@korea.upclose" target="_blank" rel="noopener noreferrer" data-category="social" class="channel-card md:col-span-4 lg:col-span-3 group flex flex-col justify-between p-6 rounded-xl border border-slate-200 bg-[#F8F9FA] hover:bg-white hover:border-[#1E40AF] transition-colors">
+                <div>
+                  <div class="flex items-center justify-between gap-2 text-xs text-slate-500 mb-3">
+                    <div class="flex items-center gap-1.5 min-w-0">
+                      <span class="font-mono tabular-nums font-semibold text-[#111318]">06</span>
+                      <span aria-hidden="true">·</span>
+                      <span class="font-semibold text-[#1E40AF]">TikTok</span>
+                      <span aria-hidden="true">·</span>
+                      <span class="truncate">Short-form</span>
+                    </div>
+                    <span class="text-slate-400 group-hover:text-[#1E40AF] shrink-0">↗</span>
+                  </div>
+                  <h3 class="text-lg font-bold text-[#111318] group-hover:text-[#1E40AF] transition-colors">TikTok 글로벌 숏폼</h3>
+                  <p class="text-sm text-slate-600 mt-1.5 leading-relaxed">글로벌 팬덤을 대상으로 빠른 호흡의 K-컬처 숏폼 클립을 발행합니다.</p>
+                </div>
+                <div class="mt-5 pt-3 border-t border-slate-200/80 flex items-center justify-between text-xs">
+                  <span class="font-mono text-slate-500 truncate max-w-[65%]">@korea.upclose</span>
+                  <span class="font-semibold text-[#111318] group-hover:text-[#1E40AF] whitespace-nowrap shrink-0">틱톡 보기</span>
+                </div>
+              </a>
+
+              <a href="https://www.threads.com/@korea.upclose" target="_blank" rel="noopener noreferrer" data-category="social" class="channel-card md:col-span-4 lg:col-span-3 group flex flex-col justify-between p-6 rounded-xl border border-slate-200 bg-[#F8F9FA] hover:bg-white hover:border-[#1E40AF] transition-colors">
+                <div>
+                  <div class="flex items-center justify-between gap-2 text-xs text-slate-500 mb-3">
+                    <div class="flex items-center gap-1.5 min-w-0">
+                      <span class="font-mono tabular-nums font-semibold text-[#111318]">07</span>
+                      <span aria-hidden="true">·</span>
+                      <span class="font-semibold text-[#1E40AF]">Threads</span>
+                      <span aria-hidden="true">·</span>
+                      <span class="truncate">Microblog</span>
+                    </div>
+                    <span class="text-slate-400 group-hover:text-[#1E40AF] shrink-0">↗</span>
+                  </div>
+                  <h3 class="text-lg font-bold text-[#111318] group-hover:text-[#1E40AF] transition-colors">Threads 데일리 노트</h3>
+                  <p class="text-sm text-slate-600 mt-1.5 leading-relaxed">매일의 작업 로그, 앱 업데이트 소식, 짧은 인사이트를 실시간으로 나눕니다.</p>
+                </div>
+                <div class="mt-5 pt-3 border-t border-slate-200/80 flex items-center justify-between text-xs">
+                  <span class="font-mono text-slate-500 truncate max-w-[65%]">@korea.upclose</span>
+                  <span class="font-semibold text-[#111318] group-hover:text-[#1E40AF] whitespace-nowrap shrink-0">스레드 보기</span>
+                </div>
+              </a>
+
+              <a href="https://x.com/brier00" target="_blank" rel="noopener noreferrer" data-category="social" class="channel-card md:col-span-4 lg:col-span-3 group flex flex-col justify-between p-6 rounded-xl border border-slate-200 bg-[#F8F9FA] hover:bg-white hover:border-[#1E40AF] transition-colors">
+                <div>
+                  <div class="flex items-center justify-between gap-2 text-xs text-slate-500 mb-3">
+                    <div class="flex items-center gap-1.5 min-w-0">
+                      <span class="font-mono tabular-nums font-semibold text-[#111318]">08</span>
+                      <span aria-hidden="true">·</span>
+                      <span class="font-semibold text-[#1E40AF]">X (Twitter)</span>
+                      <span aria-hidden="true">·</span>
+                      <span class="truncate">Real-time</span>
+                    </div>
+                    <span class="text-slate-400 group-hover:text-[#1E40AF] shrink-0">↗</span>
+                  </div>
+                  <h3 class="text-lg font-bold text-[#111318] group-hover:text-[#1E40AF] transition-colors">X 글로벌 피드</h3>
+                  <p class="text-sm text-slate-600 mt-1.5 leading-relaxed">해외 크리에이터·테크 커뮤니티와의 교류 및 빠른 업데이트 소식을 전합니다.</p>
+                </div>
+                <div class="mt-5 pt-3 border-t border-slate-200/80 flex items-center justify-between text-xs">
+                  <span class="font-mono text-slate-500 truncate max-w-[65%]">@brier00</span>
+                  <span class="font-semibold text-[#111318] group-hover:text-[#1E40AF] whitespace-nowrap shrink-0">X 프로필</span>
+                </div>
+              </a>
+            </div>
+          </div>
+        </section>
+
+        <!-- [축 2] 웹·앱 프로덕트 스튜디오 -->
+        <section id="studio" class="py-20 px-6 bg-[#0B0E14] text-slate-100">
+          <div class="max-w-6xl mx-auto">
             <div class="mb-12">
-                <span class="text-violet-400 font-bold text-sm tracking-wider uppercase">Axis 02 · App &amp; Web Studio</span>
-                <h2 class="text-3xl md:text-4xl font-extrabold mt-2">직접 기획·제작한 K-컬처 앱</h2>
-                <p class="text-slate-400 mt-2">방한 여행객과 글로벌 K-드라마 팬을 위해 로그인·광고 부담 없이 오프라인에서도 쓸 수 있게 만들었습니다.</p>
+              <p class="text-sm font-semibold text-sky-400 mb-2">02. App &amp; Web Studio</p>
+              <h2 class="text-2xl md:text-4xl font-extrabold tracking-tight text-white" style="text-wrap: balance;">
+                직접 기획·제작한 K-컬처 앱
+              </h2>
+              <p class="text-slate-300 mt-3 text-base leading-relaxed max-w-2xl">
+                방한 여행객과 글로벌 K-드라마 팬을 위해 로그인과 광고 부담 없이 오프라인 환경에서도 즉시 사용할 수 있도록 설계했습니다.
+              </p>
             </div>
 
             <div class="grid grid-cols-1 lg:grid-cols-2 gap-8">
-                <!-- 작품 1: 코리아 파켓 -->
-                <div class="rounded-3xl bg-slate-800/80 border border-slate-700 overflow-hidden flex flex-col justify-between hover:border-violet-500 transition duration-300">
-                    <div class="p-8">
-                        <div class="flex items-center justify-between mb-5">
-                            <span class="px-3 py-1 rounded-full bg-violet-500/20 text-violet-300 text-xs font-bold">APP 01 · TRAVEL</span>
-                            <span class="px-2.5 py-1 rounded-md bg-emerald-500/15 text-emerald-300 text-xs font-semibold">100% 무료 · 오프라인</span>
-                        </div>
-                        <h3 class="text-2xl md:text-3xl font-extrabold mb-3">코리아 파켓 <span class="text-slate-400 font-semibold text-lg block sm:inline">Korea Pocket</span></h3>
-                        <p class="text-slate-300 text-sm md:text-base leading-relaxed mb-6">
-                            10개국어 오프라인 생존 주문 카드·편의점 꿀팁·비건/할랄 식당·교통 계산기를 담은 100% 무료 방한 여행 필수 앱입니다.
-                        </p>
-                        <div class="flex flex-wrap gap-2">
-                            <span class="px-2.5 py-1 rounded-md bg-slate-700/80 text-slate-200 text-xs">#10개국어지원</span>
-                            <span class="px-2.5 py-1 rounded-md bg-slate-700/80 text-slate-200 text-xs">#오프라인주문카드</span>
-                            <span class="px-2.5 py-1 rounded-md bg-slate-700/80 text-slate-200 text-xs">#비건·할랄식당</span>
-                            <span class="px-2.5 py-1 rounded-md bg-slate-700/80 text-slate-200 text-xs">#교통계산기</span>
-                        </div>
-                    </div>
-                    <div class="px-8 py-5 bg-slate-800 border-t border-slate-700 flex flex-wrap gap-3">
-                        <a href="https://play.google.com/store/apps/details?id=blog.lovnpis.koreapocket" target="_blank" rel="noopener noreferrer" class="flex-1 text-center px-5 py-3 rounded-xl bg-violet-600 hover:bg-violet-500 text-white text-sm font-bold transition">
-                            Google Play 다운로드
-                        </a>
-                        <a href="https://lovnpis.blog/2026/11/21/korea-pocket-app-complete-guide-download/" target="_blank" rel="noopener noreferrer" class="flex-1 text-center px-5 py-3 rounded-xl bg-slate-700 hover:bg-slate-600 text-slate-100 text-sm font-bold transition">
-                            상세 가이드 보기 &rarr;
-                        </a>
-                    </div>
-                </div>
-
-                <!-- 작품 2: 케이드라마 프렌드 -->
-                <div class="rounded-3xl bg-slate-800/80 border border-slate-700 overflow-hidden flex flex-col justify-between hover:border-sky-500 transition duration-300">
-                    <div class="p-8">
-                        <div class="flex items-center justify-between mb-5">
-                            <span class="px-3 py-1 rounded-full bg-sky-500/20 text-sky-300 text-xs font-bold">APP 02 · K-DRAMA</span>
-                            <span class="px-2.5 py-1 rounded-md bg-emerald-500/15 text-emerald-300 text-xs font-semibold">무광고 · 무로그인</span>
-                        </div>
-                        <h3 class="text-2xl md:text-3xl font-extrabold mb-3">케이드라마 프렌드 <span class="text-slate-400 font-semibold text-lg block sm:inline">K-Drama Friend</span></h3>
-                        <p class="text-slate-300 text-sm md:text-base leading-relaxed mb-6">
-                            로그인·광고 없이 오프라인으로 K-드라마 속 문화 코드, 음식 주문 카드, 네이티브 음성 대사를 해설해 주는 글로벌 팬 가이드 앱입니다.
-                        </p>
-                        <div class="flex flex-wrap gap-2">
-                            <span class="px-2.5 py-1 rounded-md bg-slate-700/80 text-slate-200 text-xs">#K드라마문화코드</span>
-                            <span class="px-2.5 py-1 rounded-md bg-slate-700/80 text-slate-200 text-xs">#음식주문카드</span>
-                            <span class="px-2.5 py-1 rounded-md bg-slate-700/80 text-slate-200 text-xs">#네이티브음성</span>
-                            <span class="px-2.5 py-1 rounded-md bg-slate-700/80 text-slate-200 text-xs">#오프라인지원</span>
-                        </div>
-                    </div>
-                    <div class="px-8 py-5 bg-slate-800 border-t border-slate-700 flex flex-wrap gap-3">
-                        <a href="https://play.google.com/store/apps/details?id=blog.lovnpis.kdramafriend" target="_blank" rel="noopener noreferrer" class="flex-1 text-center px-5 py-3 rounded-xl bg-sky-600 hover:bg-sky-500 text-white text-sm font-bold transition">
-                            Google Play 다운로드
-                        </a>
-                        <a href="https://lovnpis.blog/2026/11/26/kdrama-friend-app-complete-guide-download/" target="_blank" rel="noopener noreferrer" class="flex-1 text-center px-5 py-3 rounded-xl bg-slate-700 hover:bg-slate-600 text-slate-100 text-sm font-bold transition">
-                            상세 가이드 보기 &rarr;
-                        </a>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- [축 3] 데일리 원샵 (쇼핑몰 커머스) -->
-    <section id="shop" class="py-20 px-5 bg-slate-50">
-        <div class="max-w-6xl mx-auto">
-            <div class="flex flex-col md:flex-row md:items-end justify-between mb-12 gap-4">
+              <!-- 코리아 파켓 -->
+              <article class="rounded-2xl bg-[#121722] border border-slate-800 overflow-hidden flex flex-col justify-between">
                 <div>
-                    <span class="text-emerald-600 font-bold text-sm tracking-wider uppercase">Axis 03 · E-Commerce</span>
-                    <h2 class="text-3xl md:text-4xl font-extrabold text-slate-900 mt-2">데일리 원샵 (Daily One Shop)</h2>
-                    <p class="text-slate-600 mt-2">매일의 일상에 실용성과 즐거움을 더하는 큐레이션 스토어입니다.</p>
+                  <div class="aspect-[4/3] w-full overflow-hidden border-b border-slate-800 bg-slate-900">
+                    <img
+                      src="./src/assets/images/app_korea_pocket_showcase_1795856628877.jpg"
+                      alt="한옥 지붕이 보이는 서울 카페에서 코리아 파켓 앱을 사용하는 여행자"
+                      referrerpolicy="no-referrer"
+                      onerror="this.style.display='none'; this.nextElementSibling.classList.remove('hidden');"
+                      class="w-full h-full object-cover"
+                    />
+                    <div class="hidden w-full h-full flex items-center justify-center p-6 text-center bg-gradient-to-br from-slate-800 to-slate-900 text-slate-300 text-sm font-semibold">
+                      코리아 파켓 (Korea Pocket)
+                    </div>
+                  </div>
+                  <div class="p-7 md:p-8">
+                    <div class="flex flex-wrap items-center gap-2 text-xs text-slate-400 mb-3">
+                      <span class="font-mono font-semibold text-sky-400">App 01</span>
+                      <span aria-hidden="true">·</span>
+                      <span>Travel Utility</span>
+                      <span aria-hidden="true">·</span>
+                      <span class="text-slate-200 font-medium">100% 무료 · 오프라인</span>
+                    </div>
+                    <h3 class="text-2xl font-extrabold text-white tracking-tight mb-3">
+                      코리아 파켓 <span class="text-slate-400 font-semibold text-lg ml-1">Korea Pocket</span>
+                    </h3>
+                    <p class="text-slate-300 text-sm md:text-base leading-relaxed mb-6">
+                      10개국어 오프라인 생존 주문 카드, 편의점 조합 가이드, 비건·할랄 식당 탐색, 대중교통 요금 계산기를 담은 방한 여행자 필수 유틸리티 앱입니다.
+                    </p>
+                    <p class="text-xs text-slate-400 leading-relaxed">
+                      10개국어 지원 · 오프라인 주문 카드 · 비건·할랄 식당 · 교통 계산기
+                    </p>
+                  </div>
                 </div>
-                <a href="https://cshop.naver.com/sksll" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center px-6 py-3.5 rounded-xl bg-emerald-600 text-white font-bold text-sm hover:bg-emerald-700 transition shadow-sm">
-                    데일리 원샵 스토어 바로가기 &rarr;
-                </a>
+                <div class="px-7 md:px-8 py-5 bg-[#0E121B] border-t border-slate-800 flex flex-wrap gap-3">
+                  <a href="https://play.google.com/store/apps/details?id=blog.lovnpis.koreapocket" target="_blank" rel="noopener noreferrer" class="flex-1 min-w-[180px] inline-flex items-center justify-center gap-1.5 px-5 py-3 rounded-lg bg-[#2563EB] hover:bg-[#1D4ED8] text-white text-sm font-semibold transition-colors whitespace-nowrap">
+                    <span>Google Play 다운로드</span><span aria-hidden="true">↗</span>
+                  </a>
+                  <a href="https://lovnpis.blog/2026/11/21/korea-pocket-app-complete-guide-download/" target="_blank" rel="noopener noreferrer" class="flex-1 min-w-[160px] inline-flex items-center justify-center gap-1.5 px-5 py-3 rounded-lg bg-slate-800 hover:bg-slate-700 text-slate-100 text-sm font-semibold transition-colors whitespace-nowrap">
+                    <span>상세 가이드 보기</span><span aria-hidden="true">↗</span>
+                  </a>
+                </div>
+              </article>
+
+              <!-- 케이드라마 프렌드 -->
+              <article class="rounded-2xl bg-[#121722] border border-slate-800 overflow-hidden flex flex-col justify-between">
+                <div>
+                  <div class="aspect-[4/3] w-full overflow-hidden border-b border-slate-800 bg-slate-900">
+                    <img
+                      src="./src/assets/images/app_kdrama_friend_showcase_1795856630883.jpg"
+                      alt="저녁 조명 아래 한국 음식 테이블과 스마트폰이 놓인 K-드라마 무드의 식당 풍경"
+                      referrerpolicy="no-referrer"
+                      onerror="this.style.display='none'; this.nextElementSibling.classList.remove('hidden');"
+                      class="w-full h-full object-cover"
+                    />
+                    <div class="hidden w-full h-full flex items-center justify-center p-6 text-center bg-gradient-to-br from-slate-800 to-slate-900 text-slate-300 text-sm font-semibold">
+                      케이드라마 프렌드 (K-Drama Friend)
+                    </div>
+                  </div>
+                  <div class="p-7 md:p-8">
+                    <div class="flex flex-wrap items-center gap-2 text-xs text-slate-400 mb-3">
+                      <span class="font-mono font-semibold text-sky-400">App 02</span>
+                      <span aria-hidden="true">·</span>
+                      <span>K-Drama Culture Guide</span>
+                      <span aria-hidden="true">·</span>
+                      <span class="text-slate-200 font-medium">무광고 · 무로그인</span>
+                    </div>
+                    <h3 class="text-2xl font-extrabold text-white tracking-tight mb-3">
+                      케이드라마 프렌드 <span class="text-slate-400 font-semibold text-lg ml-1">K-Drama Friend</span>
+                    </h3>
+                    <p class="text-slate-300 text-sm md:text-base leading-relaxed mb-6">
+                      로그인과 광고 없이 오프라인 환경에서도 K-드라마 속 문화 코드, 극중 음식 주문 카드, 네이티브 음성 대사를 즉시 해설해 주는 글로벌 팬 가이드 앱입니다.
+                    </p>
+                    <p class="text-xs text-slate-400 leading-relaxed">
+                      K-드라마 문화 코드 · 음식 주문 카드 · 네이티브 음성 · 오프라인 지원
+                    </p>
+                  </div>
+                </div>
+                <div class="px-7 md:px-8 py-5 bg-[#0E121B] border-t border-slate-800 flex flex-wrap gap-3">
+                  <a href="https://play.google.com/store/apps/details?id=blog.lovnpis.kdramafriend" target="_blank" rel="noopener noreferrer" class="flex-1 min-w-[180px] inline-flex items-center justify-center gap-1.5 px-5 py-3 rounded-lg bg-[#2563EB] hover:bg-[#1D4ED8] text-white text-sm font-semibold transition-colors whitespace-nowrap">
+                    <span>Google Play 다운로드</span><span aria-hidden="true">↗</span>
+                  </a>
+                  <a href="https://lovnpis.blog/2026/11/26/kdrama-friend-app-complete-guide-download/" target="_blank" rel="noopener noreferrer" class="flex-1 min-w-[160px] inline-flex items-center justify-center gap-1.5 px-5 py-3 rounded-lg bg-slate-800 hover:bg-slate-700 text-slate-100 text-sm font-semibold transition-colors whitespace-nowrap">
+                    <span>상세 가이드 보기</span><span aria-hidden="true">↗</span>
+                  </a>
+                </div>
+              </article>
             </div>
 
-            <!-- 대표 상품 3가지 -->
+            <!-- 앱 핵심 기능 미리보기 워크벤치 -->
+            <div class="mt-12 rounded-2xl bg-[#121722] border border-slate-800 p-6 md:p-8">
+              <div class="flex flex-col md:flex-row md:items-center justify-between gap-4 pb-6 border-b border-slate-800">
+                <div>
+                  <h3 class="text-lg font-bold text-white">앱 핵심 기능 미리보기</h3>
+                  <p class="text-sm text-slate-400 mt-1">
+                    실제 앱에 탑재된 오프라인 주문 카드, 교통비 계산기, 문화 코드 해설을 웹에서 바로 테스트해 보세요.
+                  </p>
+                </div>
+                <div role="tablist" class="inline-flex items-center gap-1 p-1 bg-[#0B0E14] border border-slate-800 rounded-lg self-start">
+                  <button type="button" data-app-tab="korea-pocket" class="app-preview-tab px-3.5 py-2 text-xs font-semibold rounded-md bg-[#2563EB] text-white whitespace-nowrap shrink-0">
+                    코리아 파켓 체험
+                  </button>
+                  <button type="button" data-app-tab="kdrama-friend" class="app-preview-tab px-3.5 py-2 text-xs font-semibold rounded-md text-slate-400 hover:text-white whitespace-nowrap shrink-0">
+                    케이드라마 프렌드 체험
+                  </button>
+                </div>
+              </div>
+
+              <!-- 코리아 파켓 체험 패널 -->
+              <div id="panel-korea-pocket" class="pt-6 grid grid-cols-1 lg:grid-cols-12 gap-8">
+                <div class="lg:col-span-7 space-y-4">
+                  <div class="flex items-center justify-between gap-3 flex-wrap">
+                    <span class="text-sm font-semibold text-slate-200">오프라인 생존 주문 카드</span>
+                    <div id="pocket-lang-tabs" class="flex flex-wrap gap-1">
+                      <button type="button" data-lang="English" class="lang-btn px-2.5 py-1 text-xs font-medium rounded-md bg-slate-700 text-white">English</button>
+                      <button type="button" data-lang="日本語" class="lang-btn px-2.5 py-1 text-xs font-medium rounded-md text-slate-400 hover:text-slate-200">日本語</button>
+                      <button type="button" data-lang="中文" class="lang-btn px-2.5 py-1 text-xs font-medium rounded-md text-slate-400 hover:text-slate-200">中文</button>
+                      <button type="button" data-lang="Español" class="lang-btn px-2.5 py-1 text-xs font-medium rounded-md text-slate-400 hover:text-slate-200">Español</button>
+                      <button type="button" data-lang="Français" class="lang-btn px-2.5 py-1 text-xs font-medium rounded-md text-slate-400 hover:text-slate-200">Français</button>
+                    </div>
+                  </div>
+
+                  <div id="pocket-situation-tabs" class="grid grid-cols-1 sm:grid-cols-3 gap-2">
+                    <button type="button" data-phrase="0" class="phrase-btn text-left px-3.5 py-2.5 rounded-lg border bg-slate-800 border-sky-500 text-white text-xs font-medium">맵기 조절 요청</button>
+                    <button type="button" data-phrase="1" class="phrase-btn text-left px-3.5 py-2.5 rounded-lg border bg-[#0E121B] border-slate-800 text-slate-400 text-xs font-medium">식단 제한 · 할랄/비건</button>
+                    <button type="button" data-phrase="2" class="phrase-btn text-left px-3.5 py-2.5 rounded-lg border bg-[#0E121B] border-slate-800 text-slate-400 text-xs font-medium">계산 및 포장</button>
+                  </div>
+
+                  <div class="rounded-xl bg-[#0B0E14] border border-slate-800 p-6">
+                    <p id="phrase-situation-label" class="text-xs text-slate-400 mb-2">직원에게 화면을 바로 보여주세요 · 맵기 조절 요청</p>
+                    <p id="phrase-korean" class="text-2xl md:text-3xl font-extrabold text-white tracking-tight">덜 맵게 해주세요.</p>
+                    <p id="phrase-romanization" class="text-xs font-mono text-sky-400 mt-2">Deol maepge haejuseyo.</p>
+                    <p id="phrase-translation" class="text-sm text-slate-300 mt-4 pt-4 border-t border-slate-800">English: Please make it less spicy.</p>
+                  </div>
+                </div>
+
+                <div class="lg:col-span-5 flex flex-col justify-between rounded-xl bg-[#0B0E14] border border-slate-800 p-6">
+                  <div>
+                    <p class="text-sm font-semibold text-slate-200 mb-2">수도권 교통카드 예상 요금</p>
+                    <p class="text-xs text-slate-400 leading-relaxed mb-6">이동 정거장 수에 따른 교통카드(티머니) 기준 기본 예상 운임을 계산합니다.</p>
+                    <label for="transit-stops-slider" class="flex items-center justify-between text-xs text-slate-300 mb-2">
+                      <span>이동 정거장 수</span>
+                      <span id="transit-stops-label" class="font-mono tabular-nums font-semibold text-white">8 정거장</span>
+                    </label>
+                    <input id="transit-stops-slider" type="range" min="1" max="30" value="8" class="w-full accent-[#2563EB] cursor-pointer" />
+                    <div class="flex justify-between text-[11px] font-mono tabular-nums text-slate-500 mt-1">
+                      <span>1정거장</span><span>15정거장</span><span>30정거장</span>
+                    </div>
+                  </div>
+                  <div class="mt-6 pt-5 border-t border-slate-800 flex items-baseline justify-between">
+                    <span class="text-xs text-slate-400">성인 교통카드 기준</span>
+                    <span id="transit-fare-value" class="text-2xl font-extrabold font-mono tabular-nums text-white">1,500원</span>
+                  </div>
+                </div>
+              </div>
+
+              <!-- 케이드라마 프렌드 체험 패널 -->
+              <div id="panel-kdrama-friend" class="hidden pt-6 grid grid-cols-1 lg:grid-cols-12 gap-6 items-start">
+                <div class="lg:col-span-4 space-y-2">
+                  <p class="text-sm font-semibold text-slate-200 mb-3">K-드라마 문화 코드 선택</p>
+                  <button type="button" data-drama="0" class="drama-btn w-full text-left p-4 rounded-xl border bg-slate-800 border-sky-500 text-white">
+                    <p class="text-sm font-bold">치맥 (치킨 + 맥주)</p>
+                    <p class="text-xs text-slate-400 mt-0.5">Chimaek Culture</p>
+                  </button>
+                  <button type="button" data-drama="1" class="drama-btn w-full text-left p-4 rounded-xl border bg-[#0B0E14] border-slate-800 text-slate-300">
+                    <p class="text-sm font-bold">두 손으로 잔 받기</p>
+                    <p class="text-xs text-slate-400 mt-0.5">Pouring &amp; Receiving Etiquette</p>
+                  </button>
+                  <button type="button" data-drama="2" class="drama-btn w-full text-left p-4 rounded-xl border bg-[#0B0E14] border-slate-800 text-slate-300">
+                    <p class="text-sm font-bold">막내의 역할</p>
+                    <p class="text-xs text-slate-400 mt-0.5">The Maknae (Youngest Member)</p>
+                  </button>
+                </div>
+
+                <div class="lg:col-span-8 rounded-xl bg-[#0B0E14] border border-slate-800 p-6 md:p-7">
+                  <p id="drama-context" class="text-xs text-sky-400 font-medium mb-1">직장인 퇴근 후 회식 및 한강 피크닉 단골 장면</p>
+                  <h4 id="drama-title" class="text-xl md:text-2xl font-extrabold text-white">치맥 (치킨 + 맥주) <span class="text-slate-400 font-medium text-base ml-1">Chimaek Culture</span></h4>
+                  <p id="drama-insight" class="text-sm md:text-base text-slate-300 leading-relaxed mt-3">
+                    한국 드라마에서 갈등을 풀거나 하루의 피로를 씻어내는 가장 일상적인 의식입니다. 배달 문화와 결합해 야외에서도 즐깁니다.
+                  </p>
+                  <div class="mt-6 pt-5 border-t border-slate-800">
+                    <p class="text-xs text-slate-400 mb-1.5">네이티브 대사 예시</p>
+                    <p id="drama-line-ko" class="text-base font-bold text-white">“오늘 같은 날엔 역시 치맥이지.”</p>
+                    <p id="drama-line-en" class="text-sm text-slate-400 mt-1">“On a day like today, nothing beats chicken and beer.”</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- [축 3] 데일리 원샵 (쇼핑몰 커머스) -->
+        <section id="shop" class="py-20 px-6 bg-[#F8F9FA] border-t border-slate-200">
+          <div class="max-w-6xl mx-auto">
+            <div class="flex flex-col md:flex-row md:items-end justify-between mb-12 gap-5">
+              <div>
+                <p class="text-sm font-semibold text-[#1E40AF] mb-2">03. Commerce Curation</p>
+                <h2 class="text-2xl md:text-4xl font-extrabold tracking-tight text-[#111318]" style="text-wrap: balance;">
+                  데일리 원샵 (Daily One Shop)
+                </h2>
+                <p class="text-slate-600 mt-3 text-base leading-relaxed max-w-2xl">
+                  매일의 일상에 실용성과 정돈된 만족감을 더하는 라이프스타일·IT 큐레이션 스토어입니다.
+                </p>
+              </div>
+              <a href="https://cshop.naver.com/sksll" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-2 px-5 py-3 rounded-lg bg-[#111318] text-white font-semibold text-sm hover:bg-[#1E40AF] transition-colors whitespace-nowrap shrink-0">
+                <span>데일리 원샵 스토어 바로가기</span><span aria-hidden="true">↗</span>
+              </a>
+            </div>
+
             <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
-                
-                <!-- [대표 상품 1] -->
-                <div class="bg-white rounded-2xl border border-slate-200 overflow-hidden hover:shadow-md transition flex flex-col justify-between">
-                    <div>
-                        <div class="h-48 bg-gradient-to-br from-emerald-50 to-slate-100 flex flex-col items-center justify-center text-slate-400 p-4 text-center">
-                            <span class="text-3xl mb-2">🛍️</span>
-                            <span class="text-xs font-semibold text-slate-500">데일리 원샵 추천 아이템 01</span>
-                        </div>
-                        <div class="p-6">
-                            <span class="text-xs font-bold text-emerald-600">BEST PICK</span>
-                            <h3 class="font-bold text-lg text-slate-900 mt-1">데일리 원샵 대표 상품 1</h3>
-                            <p class="text-sm text-slate-500 mt-1.5">스토어에서 가장 사랑받는 베스트 추천 아이템을 확인해 보세요.</p>
-                        </div>
+              <!-- 상품 1 -->
+              <article class="bg-white rounded-xl border border-slate-200 overflow-hidden flex flex-col justify-between hover:border-slate-300 transition-colors">
+                <div>
+                  <div class="aspect-[4/3] w-full overflow-hidden border-b border-slate-200 bg-slate-100">
+                    <img
+                      src="./src/assets/images/shop_item_tech_desk_1795856629821.jpg"
+                      alt="미니멀한 스톤 표면 위에 놓인 알루미늄 노트북 스탠드와 매트 블랙 텀블러"
+                      referrerpolicy="no-referrer"
+                      onerror="this.style.display='none'; this.nextElementSibling.classList.remove('hidden');"
+                      class="w-full h-full object-cover"
+                    />
+                    <div class="hidden w-full h-full flex items-center justify-center p-6 text-center bg-gradient-to-br from-slate-100 to-slate-200 text-slate-600 text-sm font-medium">데일리 원샵 대표 상품 1</div>
+                  </div>
+                  <div class="p-6">
+                    <div class="flex items-center gap-1.5 text-xs text-slate-500 mb-2">
+                      <span class="font-mono font-semibold text-[#1E40AF]">Best Pick</span><span aria-hidden="true">·</span><span>Desk &amp; IT</span>
                     </div>
-                    <div class="px-6 pb-6 flex items-center justify-between border-t border-slate-100 pt-4">
-                        <span class="font-extrabold text-slate-900">스토어 확인</span>
-                        <a href="https://cshop.naver.com/sksll" target="_blank" rel="noopener noreferrer" class="text-sm font-bold text-emerald-600 hover:underline">상품 보러가기 &rarr;</a>
-                    </div>
+                    <h3 class="font-bold text-lg text-[#111318]">데일리 원샵 대표 상품 1</h3>
+                    <p class="text-xs font-medium text-slate-500 mt-0.5">워크스페이스 &amp; IT 데스크 큐레이션</p>
+                    <p class="text-sm text-slate-600 mt-3 leading-relaxed">스토어에서 가장 사랑받는 베스트 추천 아이템을 확인해 보세요.</p>
+                  </div>
                 </div>
-
-                <!-- [대표 상품 2] -->
-                <div class="bg-white rounded-2xl border border-slate-200 overflow-hidden hover:shadow-md transition flex flex-col justify-between">
-                    <div>
-                        <div class="h-48 bg-gradient-to-br from-amber-50 to-slate-100 flex flex-col items-center justify-center text-slate-400 p-4 text-center">
-                            <span class="text-3xl mb-2">✨</span>
-                            <span class="text-xs font-semibold text-slate-500">데일리 원샵 추천 아이템 02</span>
-                        </div>
-                        <div class="p-6">
-                            <span class="text-xs font-bold text-amber-600">HOT ITEM</span>
-                            <h3 class="font-bold text-lg text-slate-900 mt-1">데일리 원샵 대표 상품 2</h3>
-                            <p class="text-sm text-slate-500 mt-1.5">블로그와 숏폼 콘텐츠에서 소개하는 실속 큐레이션 아이템입니다.</p>
-                        </div>
-                    </div>
-                    <div class="px-6 pb-6 flex items-center justify-between border-t border-slate-100 pt-4">
-                        <span class="font-extrabold text-slate-900">스토어 확인</span>
-                        <a href="https://cshop.naver.com/sksll" target="_blank" rel="noopener noreferrer" class="text-sm font-bold text-emerald-600 hover:underline">상품 보러가기 &rarr;</a>
-                    </div>
+                <div class="px-6 py-4 border-t border-slate-100 flex items-center justify-between gap-3">
+                  <button type="button" data-product="0" class="open-product-btn text-xs font-semibold text-slate-700 hover:text-[#1E40AF] py-1.5 whitespace-nowrap">큐레이션 노트 보기</button>
+                  <a href="https://cshop.naver.com/sksll" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1 text-sm font-semibold text-[#1E40AF] hover:underline whitespace-nowrap shrink-0">상품 보러가기 ↗</a>
                 </div>
+              </article>
 
-                <!-- [대표 상품 3] -->
-                <div class="bg-white rounded-2xl border border-slate-200 overflow-hidden hover:shadow-md transition flex flex-col justify-between">
-                    <div>
-                        <div class="h-48 bg-gradient-to-br from-indigo-50 to-slate-100 flex flex-col items-center justify-center text-slate-400 p-4 text-center">
-                            <span class="text-3xl mb-2">🎁</span>
-                            <span class="text-xs font-semibold text-slate-500">데일리 원샵 추천 아이템 03</span>
-                        </div>
-                        <div class="p-6">
-                            <span class="text-xs font-bold text-indigo-600">MD'S PICK</span>
-                            <h3 class="font-bold text-lg text-slate-900 mt-1">데일리 원샵 대표 상품 3</h3>
-                            <p class="text-sm text-slate-500 mt-1.5">매일의 만족도를 높여주는 데일리 원샵 엄선 아이템입니다.</p>
-                        </div>
+              <!-- 상품 2 -->
+              <article class="bg-white rounded-xl border border-slate-200 overflow-hidden flex flex-col justify-between hover:border-slate-300 transition-colors">
+                <div>
+                  <div class="aspect-[4/3] w-full overflow-hidden border-b border-slate-200 bg-slate-100">
+                    <img
+                      src="./src/assets/images/shop_item_lifestyle_living_1795856629940.jpg"
+                      alt="따뜻한 자연광 아래 트래버틴 받침대 위의 도자기 화병, 린넨, 테이블 램프"
+                      referrerpolicy="no-referrer"
+                      onerror="this.style.display='none'; this.nextElementSibling.classList.remove('hidden');"
+                      class="w-full h-full object-cover"
+                    />
+                    <div class="hidden w-full h-full flex items-center justify-center p-6 text-center bg-gradient-to-br from-slate-100 to-slate-200 text-slate-600 text-sm font-medium">데일리 원샵 대표 상품 2</div>
+                  </div>
+                  <div class="p-6">
+                    <div class="flex items-center gap-1.5 text-xs text-slate-500 mb-2">
+                      <span class="font-mono font-semibold text-[#1E40AF]">Hot Item</span><span aria-hidden="true">·</span><span>Living &amp; Object</span>
                     </div>
-                    <div class="px-6 pb-6 flex items-center justify-between border-t border-slate-100 pt-4">
-                        <span class="font-extrabold text-slate-900">스토어 확인</span>
-                        <a href="https://cshop.naver.com/sksll" target="_blank" rel="noopener noreferrer" class="text-sm font-bold text-emerald-600 hover:underline">상품 보러가기 &rarr;</a>
-                    </div>
+                    <h3 class="font-bold text-lg text-[#111318]">데일리 원샵 대표 상품 2</h3>
+                    <p class="text-xs font-medium text-slate-500 mt-0.5">일상의 밀도를 높이는 리빙 셀렉션</p>
+                    <p class="text-sm text-slate-600 mt-3 leading-relaxed">블로그와 숏폼 콘텐츠에서 소개하는 실속 큐레이션 아이템입니다.</p>
+                  </div>
                 </div>
+                <div class="px-6 py-4 border-t border-slate-100 flex items-center justify-between gap-3">
+                  <button type="button" data-product="1" class="open-product-btn text-xs font-semibold text-slate-700 hover:text-[#1E40AF] py-1.5 whitespace-nowrap">큐레이션 노트 보기</button>
+                  <a href="https://cshop.naver.com/sksll" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1 text-sm font-semibold text-[#1E40AF] hover:underline whitespace-nowrap shrink-0">상품 보러가기 ↗</a>
+                </div>
+              </article>
 
+              <!-- 상품 3 -->
+              <article class="bg-white rounded-xl border border-slate-200 overflow-hidden flex flex-col justify-between hover:border-slate-300 transition-colors">
+                <div>
+                  <div class="aspect-[4/3] w-full overflow-hidden border-b border-slate-200 bg-slate-100">
+                    <img
+                      src="./src/assets/images/shop_item_daily_kit_1795856631006.jpg"
+                      alt="콘크리트 표면 위에 정돈된 차콜 테크 파우치, 스테인리스 보틀, 포켓 노트"
+                      referrerpolicy="no-referrer"
+                      onerror="this.style.display='none'; this.nextElementSibling.classList.remove('hidden');"
+                      class="w-full h-full object-cover"
+                    />
+                    <div class="hidden w-full h-full flex items-center justify-center p-6 text-center bg-gradient-to-br from-slate-100 to-slate-200 text-slate-600 text-sm font-medium">데일리 원샵 대표 상품 3</div>
+                  </div>
+                  <div class="p-6">
+                    <div class="flex items-center gap-1.5 text-xs text-slate-500 mb-2">
+                      <span class="font-mono font-semibold text-[#1E40AF]">MD's Pick</span><span aria-hidden="true">·</span><span>Daily Carry</span>
+                    </div>
+                    <h3 class="font-bold text-lg text-[#111318]">데일리 원샵 대표 상품 3</h3>
+                    <p class="text-xs font-medium text-slate-500 mt-0.5">이동과 출퇴근을 돕는 포터블 키트</p>
+                    <p class="text-sm text-slate-600 mt-3 leading-relaxed">매일의 만족도를 높여주는 데일리 원샵 엄선 아이템입니다.</p>
+                  </div>
+                </div>
+                <div class="px-6 py-4 border-t border-slate-100 flex items-center justify-between gap-3">
+                  <button type="button" data-product="2" class="open-product-btn text-xs font-semibold text-slate-700 hover:text-[#1E40AF] py-1.5 whitespace-nowrap">큐레이션 노트 보기</button>
+                  <a href="https://cshop.naver.com/sksll" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1 text-sm font-semibold text-[#1E40AF] hover:underline whitespace-nowrap shrink-0">상품 보러가기 ↗</a>
+                </div>
+              </article>
             </div>
+          </div>
+        </section>
+      </main>
+
+      <!-- 상품 큐레이션 상세 모달 -->
+      <div id="product-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title" class="hidden fixed inset-0 z-50 flex items-center justify-center bg-black/60 backdrop-blur-xs p-4">
+        <div class="w-full max-w-lg rounded-2xl bg-white border border-slate-200 overflow-hidden shadow-xl">
+          <div class="aspect-[16/10] w-full overflow-hidden border-b border-slate-200 bg-slate-100 relative">
+            <img id="modal-image" src="" alt="" referrerpolicy="no-referrer" class="w-full h-full object-cover" />
+            <button id="modal-close-x" type="button" aria-label="닫기" class="absolute top-3 right-3 w-10 h-10 rounded-full bg-white/95 text-[#111318] flex items-center justify-center border border-slate-200 hover:bg-slate-100">✕</button>
+          </div>
+          <div class="p-6 md:p-7">
+            <p id="modal-meta" class="text-xs font-medium text-slate-500 mb-1.5"></p>
+            <h3 id="modal-title" class="text-xl font-extrabold text-[#111318]"></h3>
+            <p id="modal-note" class="text-sm text-slate-600 mt-3 leading-relaxed"></p>
+            <p id="modal-highlights" class="text-xs font-medium text-slate-500 mt-4 pt-4 border-t border-slate-100"></p>
+            <div class="mt-6 flex items-center gap-3">
+              <a href="https://cshop.naver.com/sksll" target="_blank" rel="noopener noreferrer" class="flex-1 inline-flex items-center justify-center gap-1.5 px-5 py-3 rounded-lg bg-[#111318] text-white text-sm font-semibold hover:bg-[#1E40AF] transition-colors">
+                네이버 스토어에서 확인 ↗
+              </a>
+              <button id="modal-close-btn" type="button" class="px-4 py-3 rounded-lg border border-slate-200 text-sm font-semibold text-slate-700 hover:bg-slate-50">닫기</button>
+            </div>
+          </div>
         </div>
-    </section>
+      </div>
 
-    <!-- 문의 및 푸터 -->
-    <footer id="contact" class="bg-white border-t border-slate-200 py-16 px-5">
-        <div class="max-w-4xl mx-auto text-center">
-            <span class="text-indigo-600 font-bold text-xs tracking-wider uppercase">Contact &amp; Collaboration</span>
-            <h2 class="text-2xl md:text-3xl font-extrabold text-slate-900 mt-2 mb-3">비즈니스 · 앱 제휴 · 커머스 문의</h2>
-            <p class="text-slate-600 text-sm mb-8">콘텐츠 협업, 코리아 파켓·케이드라마 프렌드 제휴, 데일리 원샵 관련 문의는 아래 이메일로 편하게 연락해 주세요.</p>
-            
-            <div class="flex flex-col sm:flex-row items-center justify-center gap-3">
-                <a href="mailto:lovnpis67@gmail.com" class="w-full sm:w-auto px-7 py-3.5 rounded-full bg-slate-900 text-white font-bold text-sm hover:bg-indigo-600 transition">
-                    ✉️ 이메일 보내기 (lovnpis67@gmail.com)
-                </a>
-                <button id="copy-email-btn" type="button" class="w-full sm:w-auto px-6 py-3.5 rounded-full bg-slate-100 text-slate-700 font-bold text-sm hover:bg-slate-200 transition">
-                    📋 이메일 주소 복사
-                </button>
+      <!-- 문의 및 푸터 -->
+      <footer id="contact" class="bg-white border-t border-slate-200 pt-20 pb-12 px-6">
+        <div class="max-w-6xl mx-auto">
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 pb-16 border-b border-slate-200">
+            <div class="lg:col-span-5 flex flex-col justify-between">
+              <div>
+                <p class="text-sm font-semibold text-[#1E40AF] mb-2">Contact &amp; Collaboration</p>
+                <h2 class="text-2xl md:text-3xl font-extrabold tracking-tight text-[#111318]" style="text-wrap: balance;">
+                  비즈니스 · 앱 제휴 · 커머스 문의
+                </h2>
+                <p class="text-slate-600 text-sm md:text-base mt-3 leading-relaxed">
+                  콘텐츠 협업, 코리아 파켓·케이드라마 프렌드 제휴, 데일리 원샵 관련 제안은 공식 이메일 또는 우측 문의 양식으로 편하게 전달해 주세요.
+                </p>
+              </div>
+              <div class="mt-8 space-y-3">
+                <div class="p-4 rounded-xl bg-[#F8F9FA] border border-slate-200">
+                  <p class="text-xs text-slate-500 mb-1">공식 대표 이메일</p>
+                  <p class="font-mono text-sm font-semibold text-[#111318] select-all">lovnpis67@gmail.com</p>
+                </div>
+                <div class="flex flex-wrap gap-3">
+                  <a href="mailto:lovnpis67@gmail.com" class="flex-1 min-w-[170px] inline-flex items-center justify-center gap-2 px-5 py-3 rounded-lg bg-[#111318] text-white text-sm font-semibold hover:bg-[#1E40AF] transition-colors whitespace-nowrap">
+                    이메일 바로 보내기
+                  </a>
+                  <button id="copy-email-btn" type="button" class="inline-flex items-center justify-center gap-2 px-5 py-3 rounded-lg border border-slate-200 bg-white text-slate-800 text-sm font-semibold hover:bg-slate-50 transition-colors whitespace-nowrap">
+                    주소 복사
+                  </button>
+                </div>
+              </div>
             </div>
 
-            <div class="mt-12 pt-8 border-t border-slate-100 text-xs text-slate-400 space-y-1">
-                <p class="font-semibold text-slate-500">Korea Up Close Studio (Daily One Hub)</p>
-                <p>&copy; <span id="current-year"></span> Korea Up Close Studio · Korea Pocket · K-Drama Friend · Daily One Shop. All rights reserved.</p>
+            <div class="lg:col-span-7">
+              <div class="rounded-2xl bg-[#F8F9FA] border border-slate-200 p-6 md:p-8">
+                <form id="inquiry-form" novalidate class="space-y-4">
+                  <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                    <div>
+                      <label for="inquiry-name" class="block text-xs font-semibold text-slate-700 mb-1.5">성함 또는 브랜드명</label>
+                      <input id="inquiry-name" type="text" placeholder="예: 홍길동 / 브랜드 스튜디오" class="w-full px-3.5 py-2.5 rounded-lg bg-white border border-slate-300 text-sm text-[#111318] placeholder:text-slate-400 focus:outline-none focus:border-[#1E40AF]" />
+                    </div>
+                    <div>
+                      <label for="inquiry-email" class="block text-xs font-semibold text-slate-700 mb-1.5">회신 이메일</label>
+                      <input id="inquiry-email" type="email" placeholder="name@company.com" class="w-full px-3.5 py-2.5 rounded-lg bg-white border border-slate-300 text-sm text-[#111318] placeholder:text-slate-400 focus:outline-none focus:border-[#1E40AF]" />
+                    </div>
+                  </div>
+                  <div>
+                    <label for="inquiry-topic" class="block text-xs font-semibold text-slate-700 mb-1.5">문의 분야</label>
+                    <select id="inquiry-topic" class="w-full px-3.5 py-2.5 rounded-lg bg-white border border-slate-300 text-sm text-[#111318] focus:outline-none focus:border-[#1E40AF]">
+                      <option value="콘텐츠 · 채널 협업">콘텐츠 · 채널 협업</option>
+                      <option value="앱 제휴 (코리아 파켓 · 케이드라마 프렌드)">앱 제휴 (코리아 파켓 · 케이드라마 프렌드)</option>
+                      <option value="데일리 원샵 커머스 입점·제안">데일리 원샵 커머스 입점·제안</option>
+                      <option value="기타 비즈니스 문의">기타 비즈니스 문의</option>
+                    </select>
+                  </div>
+                  <div>
+                    <label for="inquiry-message" class="block text-xs font-semibold text-slate-700 mb-1.5">문의 내용</label>
+                    <textarea id="inquiry-message" rows="3" placeholder="협업 목적, 일정, 제안 내용을 간략히 적어주세요." class="w-full px-3.5 py-2.5 rounded-lg bg-white border border-slate-300 text-sm text-[#111318] placeholder:text-slate-400 focus:outline-none focus:border-[#1E40AF]"></textarea>
+                  </div>
+                  <p id="inquiry-error" role="alert" class="hidden text-xs font-semibold text-red-700"></p>
+                  <div class="flex items-center justify-between gap-4 pt-1">
+                    <p class="text-xs text-slate-500">제출 시 메일 전송 초안이 생성됩니다.</p>
+                    <button type="submit" class="px-5 py-2.5 rounded-lg bg-[#111318] text-white text-sm font-semibold hover:bg-[#1E40AF] transition-colors whitespace-nowrap">
+                      문의 작성 완료
+                    </button>
+                  </div>
+                </form>
+
+                <div id="inquiry-success" class="hidden py-6 space-y-4">
+                  <p class="text-emerald-800 font-bold text-lg">문의 초안이 준비되었습니다</p>
+                  <p id="inquiry-success-desc" class="text-sm text-slate-600 leading-relaxed"></p>
+                  <div class="flex flex-wrap gap-3 pt-2">
+                    <a id="inquiry-mailto-link" href="mailto:lovnpis67@gmail.com" class="inline-flex items-center gap-2 px-5 py-3 rounded-lg bg-[#1E40AF] text-white text-sm font-semibold hover:bg-[#1E3A8A]">
+                      메일 앱에서 전송하기
+                    </a>
+                    <button id="inquiry-reset-btn" type="button" class="px-4 py-3 rounded-lg border border-slate-300 bg-white text-slate-700 text-sm font-semibold hover:bg-slate-50">
+                      새로 작성하기
+                    </button>
+                  </div>
+                </div>
+              </div>
             </div>
+          </div>
+
+          <div class="pt-8 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4 text-xs text-slate-500">
+            <div>
+              <p class="font-semibold text-[#111318]">Korea Up Close Studio (Daily One Hub)</p>
+              <p class="mt-1">&copy; <span id="current-year"></span> Korea Up Close Studio · Korea Pocket · K-Drama Friend · Daily One Shop.</p>
+            </div>
+            <div class="flex flex-wrap items-center gap-5">
+              <a href="#pipeline" class="hover:text-[#111318]">파이프라인</a>
+              <a href="#studio" class="hover:text-[#111318]">앱 스튜디오</a>
+              <a href="#shop" class="hover:text-[#111318]">데일리 원샵</a>
+            </div>
+          </div>
         </div>
-    </footer>
+      </footer>
+    </div>
 
-    <!-- 인터랙션 & 1년 챌린지 자동 계산 스크립트 -->
     <script>
-        const menuBtn = document.getElementById('menu-btn');
-        const mobileMenu = document.getElementById('mobile-menu');
-        menuBtn.addEventListener('click', () => {
-            mobileMenu.classList.toggle('hidden');
+      const mobileBtn = document.getElementById('mobile-menu-btn');
+      const mobileMenu = document.getElementById('mobile-menu');
+      const iconOpen = document.getElementById('menu-icon-open');
+      const iconClose = document.getElementById('menu-icon-close');
+
+      mobileBtn.addEventListener('click', () => {
+        const isHidden = mobileMenu.classList.toggle('hidden');
+        mobileBtn.setAttribute('aria-expanded', String(!isHidden));
+        iconOpen.classList.toggle('hidden', !isHidden);
+        iconClose.classList.toggle('hidden', isHidden);
+      });
+
+      document.querySelectorAll('.mobile-nav-link').forEach((link) => {
+        link.addEventListener('click', () => {
+          mobileMenu.classList.add('hidden');
+          mobileBtn.setAttribute('aria-expanded', 'false');
+          iconOpen.classList.remove('hidden');
+          iconClose.classList.add('hidden');
         });
-        mobileMenu.querySelectorAll('a').forEach(link => {
-            link.addEventListener('click', () => mobileMenu.classList.add('hidden'));
+      });
+
+      (function updateChallenge() {
+        const start = new Date(2026, 9, 11);
+        const now = new Date();
+        const today = new Date(now.getFullYear(), now.getMonth(), now.getDate());
+        const diffDays = Math.floor((today - start) / (1000 * 60 * 60 * 24));
+
+        let statusText = '';
+        let percentText = '';
+        let barWidth = 5;
+
+        if (diffDays < 0) {
+          statusText = 'D-' + Math.abs(diffDays) + ' 준비 중';
+          percentText = '준비 단계';
+        } else if (diffDays >= 365) {
+          statusText = 'Day 365 / 365';
+          percentText = '100% 완주';
+          barWidth = 100;
+        } else {
+          const day = diffDays + 1;
+          const pct = Math.min(100, Math.round((day / 365) * 100));
+          statusText = 'Day ' + day + ' / 365';
+          percentText = pct + '%';
+          barWidth = Math.max(4, pct);
+        }
+
+        document.getElementById('hero-challenge-status').textContent = statusText;
+        document.getElementById('strip-challenge-status').textContent = statusText;
+        document.getElementById('strip-challenge-percent').textContent = percentText;
+        document.getElementById('challenge-status').textContent = statusText;
+        document.getElementById('challenge-percent').textContent = percentText;
+        document.getElementById('challenge-bar').style.width = barWidth + '%';
+      })();
+
+      const milestones = [
+        { title: '8채널 콘텐츠 파이프라인 정착', range: 'Day 01 – 90', summary: '블로그·뉴스레터 기반 딥 콘텐츠 생산과 5대 숏폼·SNS 자동 배포 루틴을 구축합니다.' },
+        { title: 'K-컬처 앱 유저베이스 확장', range: 'Day 91 – 180', summary: '코리아 파켓과 케이드라마 프렌드 앱의 글로벌 검색 유입 및 오프라인 활용도를 고도화합니다.' },
+        { title: '콘텐츠-커머스 순환 연결', range: 'Day 181 – 270', summary: '리뷰 콘텐츠와 데일리 원샵 큐레이션 아이템을 결합해 지속 가능한 커머스 전환을 만듭니다.' },
+        { title: '연간 아카이브 및 수익화 완성', range: 'Day 271 – 365', summary: '1년간 축적된 8개 채널 트래픽, 2종 앱 프로덕트, 스토어 운영 데이터를 통합 결산합니다.' }
+      ];
+
+      document.querySelectorAll('.phase-btn').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          const idx = Number(btn.dataset.phase);
+          const m = milestones[idx];
+          document.getElementById('milestone-title').textContent = m.title;
+          document.getElementById('milestone-range').textContent = m.range;
+          document.getElementById('milestone-summary').textContent = m.summary;
+          document.querySelectorAll('.phase-btn').forEach((b) => {
+            b.className = b === btn
+              ? 'phase-btn py-1.5 px-2 text-xs font-semibold rounded-md bg-white text-[#111318] shadow-xs whitespace-nowrap truncate'
+              : 'phase-btn py-1.5 px-2 text-xs font-semibold rounded-md text-slate-600 hover:text-[#111318] whitespace-nowrap truncate';
+          });
         });
+      });
 
-        const CHALLENGE_START_DATE = '2026-10-11';
-        (function updateChallengeProgress() {
-            const start = new Date(CHALLENGE_START_DATE + 'T00:00:00');
-            const now = new Date();
-            const today = new Date(now.getFullYear(), now.getMonth(), now.getDate());
-            const diffDays = Math.floor((today - start) / (1000 * 60 * 60 * 24));
-
-            const statusEl = document.getElementById('challenge-status');
-            const barEl = document.getElementById('challenge-bar');
-            const percentEl = document.getElementById('challenge-percent');
-            const startLabelEl = document.getElementById('challenge-start-label');
-
-            startLabelEl.textContent = `시작일: ${CHALLENGE_START_DATE}`;
-
-            if (diffDays < 0) {
-                const daysLeft = Math.abs(diffDays);
-                statusEl.textContent = `D-${daysLeft} (준비 중)`;
-                barEl.style.width = '5%';
-                percentEl.textContent = '준비 단계';
-            } else if (diffDays >= 365) {
-                statusEl.textContent = `Day 365 / 365 🎉`;
-                barEl.style.width = '100%';
-                percentEl.textContent = '100% 완주!';
-            } else {
-                const currentDay = diffDays + 1;
-                const percent = Math.min(100, Math.round((currentDay / 365) * 100));
-                statusEl.textContent = `Day ${currentDay} / 365`;
-                barEl.style.width = `${percent}%`;
-                percentEl.textContent = `${percent}%`;
-            }
-        })();
-
-        const copyBtn = document.getElementById('copy-email-btn');
-        copyBtn.addEventListener('click', async () => {
-            try {
-                await navigator.clipboard.writeText('lovnpis67@gmail.com');
-                copyBtn.textContent = '✅ 복사되었습니다!';
-                setTimeout(() => {
-                    copyBtn.textContent = '📋 이메일 주소 복사';
-                }, 2000);
-            } catch (e) {
-                alert('이메일 주소: lovnpis67@gmail.com');
-            }
+      document.querySelectorAll('.filter-btn').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          const filter = btn.dataset.filter;
+          let visibleCount = 0;
+          document.querySelectorAll('.channel-card').forEach((card) => {
+            const cat = card.dataset.category;
+            const show = filter === 'all' || cat === filter;
+            card.classList.toggle('hidden', !show);
+            if (show) visibleCount++;
+          });
+          document.getElementById('channel-count-label').textContent = '표시 중인 채널 ' + visibleCount + ' / 8';
+          document.querySelectorAll('.filter-btn').forEach((b) => {
+            b.className = b === btn
+              ? 'filter-btn px-3.5 py-2 text-xs font-semibold rounded-md bg-white text-[#111318] shadow-xs whitespace-nowrap shrink-0'
+              : 'filter-btn px-3.5 py-2 text-xs font-semibold rounded-md text-slate-600 hover:text-[#111318] whitespace-nowrap shrink-0';
+          });
         });
+      });
 
-        document.getElementById('current-year').textContent = new Date().getFullYear();
+      const phrases = [
+        {
+          situation: '맵기 조절 요청',
+          korean: '덜 맵게 해주세요.',
+          romanization: 'Deol maepge haejuseyo.',
+          translations: {
+            English: 'Please make it less spicy.',
+            '日本語': '辛さを控えめにしてください。',
+            '中文': '请做微辣（不要太辣）。',
+            'Español': 'Por favor, hágalo menos picante.',
+            'Français': 'Veuillez le préparer moins épicé.'
+          }
+        },
+        {
+          situation: '식단 제한 · 할랄/비건',
+          korean: '돼지고기 빼고 주실 수 있나요?',
+          romanization: 'Dwaejigogi ppaego jusil su innayo?',
+          translations: {
+            English: 'Could you please leave out the pork?',
+            '日本語': '豚肉を抜いていただけますか？',
+            '中文': '可以不放猪肉吗？',
+            'Español': '¿Podría quitar el cerdo, por favor?',
+            'Français': 'Pourriez-vous le servir sans porc ?'
+          }
+        },
+        {
+          situation: '계산 및 포장',
+          korean: '남은 음식 포장될까요?',
+          romanization: 'Nameun eumsik pojangdoelkkayo?',
+          translations: {
+            English: 'Can I get the leftovers packed to go?',
+            '日本語': '残った料理を持ち帰りできますか？',
+            '中文': '剩下的食物可以打包吗？',
+            'Español': '¿Puedo llevar lo que sobró?',
+            'Français': 'Puis-je emporter les restes ?'
+          }
+        }
+      ];
+      let currentLang = 'English';
+      let currentPhraseIdx = 0;
+
+      function renderPhrase() {
+        const p = phrases[currentPhraseIdx];
+        document.getElementById('phrase-situation-label').textContent = '직원에게 화면을 바로 보여주세요 · ' + p.situation;
+        document.getElementById('phrase-korean').textContent = p.korean;
+        document.getElementById('phrase-romanization').textContent = p.romanization;
+        document.getElementById('phrase-translation').textContent = currentLang + ': ' + p.translations[currentLang];
+      }
+
+      document.querySelectorAll('.lang-btn').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          currentLang = btn.dataset.lang;
+          document.querySelectorAll('.lang-btn').forEach((b) => {
+            b.className = b === btn
+              ? 'lang-btn px-2.5 py-1 text-xs font-medium rounded-md bg-slate-700 text-white'
+              : 'lang-btn px-2.5 py-1 text-xs font-medium rounded-md text-slate-400 hover:text-slate-200';
+          });
+          renderPhrase();
+        });
+      });
+
+      document.querySelectorAll('.phrase-btn').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          currentPhraseIdx = Number(btn.dataset.phrase);
+          document.querySelectorAll('.phrase-btn').forEach((b) => {
+            b.className = b === btn
+              ? 'phrase-btn text-left px-3.5 py-2.5 rounded-lg border bg-slate-800 border-sky-500 text-white text-xs font-medium'
+              : 'phrase-btn text-left px-3.5 py-2.5 rounded-lg border bg-[#0E121B] border-slate-800 text-slate-400 text-xs font-medium';
+          });
+          renderPhrase();
+        });
+      });
+
+      const stopsSlider = document.getElementById('transit-stops-slider');
+      stopsSlider.addEventListener('input', () => {
+        const stops = Number(stopsSlider.value);
+        const fare = 1400 + Math.max(0, Math.floor((stops - 5) / 2)) * 100;
+        document.getElementById('transit-stops-label').textContent = stops + ' 정거장';
+        document.getElementById('transit-fare-value').textContent = fare.toLocaleString() + '원';
+      });
+
+      const dramaCards = [
+        {
+          context: '직장인 퇴근 후 회식 및 한강 피크닉 단골 장면',
+          title: '치맥 (치킨 + 맥주)',
+          en: 'Chimaek Culture',
+          insight: '한국 드라마에서 갈등을 풀거나 하루의 피로를 씻어내는 가장 일상적인 의식입니다. 배달 문화와 결합해 야외에서도 즐깁니다.',
+          lineKo: '“오늘 같은 날엔 역시 치맥이지.”',
+          lineEn: '“On a day like today, nothing beats chicken and beer.”'
+        },
+        {
+          context: '선후배 및 상사와의 식사 자리',
+          title: '두 손으로 잔 받기',
+          en: 'Pouring & Receiving Etiquette',
+          insight: '윗사람이 술을 따라줄 때는 두 손으로 잔을 받고, 마실 때는 고개를 살짝 옆으로 돌리는 것이 한국 드라마 속 예절 코드입니다.',
+          lineKo: '“한 잔 받으세요, 오늘 고생 많으셨습니다.”',
+          lineEn: '“Please let me pour you a glass—great work today.”'
+        },
+        {
+          context: '사무실 팀 워크숍 또는 가족 식탁',
+          title: '막내의 역할',
+          en: 'The Maknae (Youngest Member)',
+          insight: '조직이나 모임에서 가장 어린 사람을 뜻하며, 수저를 놓거나 분위기 메이커를 자처하는 정감 있는 관계 역학을 보여줍니다.',
+          lineKo: '“수저는 제가 먼저 놓겠습니다!”',
+          lineEn: '“I’ll set the spoons and chopsticks first!”'
+        }
+      ];
+
+      document.querySelectorAll('.drama-btn').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          const d = dramaCards[Number(btn.dataset.drama)];
+          document.getElementById('drama-context').textContent = d.context;
+          const titleEl = document.getElementById('drama-title');
+          titleEl.textContent = d.title + ' ';
+          const span = document.createElement('span');
+          span.className = 'text-slate-400 font-medium text-base ml-1';
+          span.textContent = d.en;
+          titleEl.appendChild(span);
+          document.getElementById('drama-insight').textContent = d.insight;
+          document.getElementById('drama-line-ko').textContent = d.lineKo;
+          document.getElementById('drama-line-en').textContent = d.lineEn;
+          document.querySelectorAll('.drama-btn').forEach((b) => {
+            b.className = b === btn
+              ? 'drama-btn w-full text-left p-4 rounded-xl border bg-slate-800 border-sky-500 text-white'
+              : 'drama-btn w-full text-left p-4 rounded-xl border bg-[#0B0E14] border-slate-800 text-slate-300';
+          });
+        });
+      });
+
+      document.querySelectorAll('.app-preview-tab').forEach((tab) => {
+        tab.addEventListener('click', () => {
+          const target = tab.dataset.appTab;
+          document.getElementById('panel-korea-pocket').classList.toggle('hidden', target !== 'korea-pocket');
+          document.getElementById('panel-kdrama-friend').classList.toggle('hidden', target !== 'kdrama-friend');
+          document.querySelectorAll('.app-preview-tab').forEach((t) => {
+            t.className = t === tab
+              ? 'app-preview-tab px-3.5 py-2 text-xs font-semibold rounded-md bg-[#2563EB] text-white whitespace-nowrap shrink-0'
+              : 'app-preview-tab px-3.5 py-2 text-xs font-semibold rounded-md text-slate-400 hover:text-white whitespace-nowrap shrink-0';
+          });
+        });
+      });
+
+      const shopProducts = [
+        {
+          meta: 'Collection 01 · Best Pick · Desk & IT',
+          title: '데일리 원샵 대표 상품 1',
+          note: '매일 마주하는 책상 위 동선을 단순하게 정리해 주는 실용적인 IT·워크스페이스 소품 라인업입니다. 내구성과 마감 완성도를 기준으로 선별했습니다.',
+          highlights: '책상 공간 효율화 · 실사용 검증 완료 · 네이버 스마트스토어 정식 등록',
+          image: './src/assets/images/shop_item_tech_desk_1795856629821.jpg'
+        },
+        {
+          meta: 'Collection 02 · Hot Item · Living & Object',
+          title: '데일리 원샵 대표 상품 2',
+          note: '네이버 블로그와 숏폼 리뷰를 통해 가장 문의가 많았던 생활 밀착형 아이템을 중심으로 구성했습니다. 과장 없는 실사용 후기를 기반으로 소개합니다.',
+          highlights: '콘텐츠 연동 추천 · 합리적 가격대 · 일상 인테리어 조화',
+          image: './src/assets/images/shop_item_lifestyle_living_1795856629940.jpg'
+        },
+        {
+          meta: "Collection 03 · MD's Pick · Daily Carry",
+          title: '데일리 원샵 대표 상품 3',
+          note: '외출과 여행, 카페 작업 시 가방 속 수납과 휴대를 간편하게 만들어 주는 에센셜 아이템입니다. 가벼운 무게와 실용적인 수납 구조에 집중했습니다.',
+          highlights: '컴팩트 휴대성 · 깔끔한 매트 질감 · 여행·출퇴근 겸용',
+          image: './src/assets/images/shop_item_daily_kit_1795856631006.jpg'
+        }
+      ];
+
+      const modal = document.getElementById('product-modal');
+      function closeModal() {
+        modal.classList.add('hidden');
+      }
+
+      document.querySelectorAll('.open-product-btn').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          const item = shopProducts[Number(btn.dataset.product)];
+          document.getElementById('modal-meta').textContent = item.meta;
+          document.getElementById('modal-title').textContent = item.title;
+          document.getElementById('modal-note').textContent = item.note;
+          document.getElementById('modal-highlights').textContent = item.highlights;
+          const img = document.getElementById('modal-image');
+          img.src = item.image;
+          img.alt = item.title;
+          modal.classList.remove('hidden');
+        });
+      });
+
+      document.getElementById('modal-close-x').addEventListener('click', closeModal);
+      document.getElementById('modal-close-btn').addEventListener('click', closeModal);
+      modal.addEventListener('click', (e) => {
+        if (e.target === modal) closeModal();
+      });
+      window.addEventListener('keydown', (e) => {
+        if (e.key === 'Escape' && !modal.classList.contains('hidden')) closeModal();
+      });
+
+      const copyBtn = document.getElementById('copy-email-btn');
+      copyBtn.addEventListener('click', async () => {
+        try {
+          await navigator.clipboard.writeText('lovnpis67@gmail.com');
+          copyBtn.textContent = '복사되었습니다';
+          setTimeout(() => { copyBtn.textContent = '주소 복사'; }, 2400);
+        } catch {
+          copyBtn.textContent = 'lovnpis67@gmail.com';
+        }
+      });
+
+      const inquiryForm = document.getElementById('inquiry-form');
+      const inquirySuccess = document.getElementById('inquiry-success');
+      const inquiryError = document.getElementById('inquiry-error');
+
+      inquiryForm.addEventListener('submit', (e) => {
+        e.preventDefault();
+        inquiryError.classList.add('hidden');
+
+        const name = document.getElementById('inquiry-name').value.trim();
+        const email = document.getElementById('inquiry-email').value.trim();
+        const topic = document.getElementById('inquiry-topic').value;
+        const message = document.getElementById('inquiry-message').value.trim();
+
+        if (!name) {
+          inquiryError.textContent = '성함 또는 브랜드명을 입력해 주세요.';
+          inquiryError.classList.remove('hidden');
+          return;
+        }
+        if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
+          inquiryError.textContent = '올바른 회신 이메일 주소를 입력해 주세요.';
+          inquiryError.classList.remove('hidden');
+          return;
+        }
+        if (message.length < 10) {
+          inquiryError.textContent = '문의 내용을 10자 이상 입력해 주세요.';
+          inquiryError.classList.remove('hidden');
+          return;
+        }
+
+        const mailtoHref =
+          'mailto:lovnpis67@gmail.com?subject=' +
+          encodeURIComponent('[Korea Up Close Studio] ' + topic + ' - ' + name) +
+          '&body=' +
+          encodeURIComponent('성함/브랜드: ' + name + '\n회신 이메일: ' + email + '\n문의 분야: ' + topic + '\n\n' + message);
+
+        document.getElementById('inquiry-success-desc').textContent =
+          '작성하신 내용(' + topic + ')이 정리되었습니다. 아래 버튼을 누르면 기본 메일 앱에서 바로 전송할 수 있습니다.';
+        document.getElementById('inquiry-mailto-link').href = mailtoHref;
+
+        inquiryForm.classList.add('hidden');
+        inquirySuccess.classList.remove('hidden');
+      });
+
+      document.getElementById('inquiry-reset-btn').addEventListener('click', () => {
+        inquiryForm.reset();
+        inquirySuccess.classList.add('hidden');
+        inquiryForm.classList.remove('hidden');
+      });
+
+      document.getElementById('current-year').textContent = new Date().getFullYear();
     </script>
-</body>
+  </body>
 </html>
