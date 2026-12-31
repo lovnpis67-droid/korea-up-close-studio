@@ -3,22 +3,22 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Korea Up Close Studio | 콘텐츠 파이프라인 · K-컬처 앱 · 데일리 원샵</title>
+    <title>Korea Up Close Studio | 콘텐츠 · 앱 · 게임 상점 · 데일리 원샵</title>
     <meta
       name="description"
-      content="Korea Up Close Studio — 1년 수익화 콘텐츠 파이프라인, 무료 K-컬처 여행·드라마 앱(코리아 파켓, 케이드라마 프렌드), 그리고 데일리 원샵을 한곳에 모은 공식 브랜드 허브입니다."
+      content="Korea Up Close Studio의 콘텐츠와 모바일 앱, 데일리 원샵을 만나보세요. 게임 상점에서 타이탄 빌리지, 보스 스왑, 타임 시프를 무료로 플레이하세요."
     />
     <meta property="og:type" content="website" />
     <meta property="og:title" content="Korea Up Close Studio | 공식 브랜드 허브" />
     <meta
       property="og:description"
-      content="1년 수익화 콘텐츠 파이프라인 · 코리아 파켓 & 케이드라마 프렌드 앱 · 데일리 원샵"
+      content="Korea Up Close Studio의 콘텐츠와 모바일 앱, 데일리 원샵을 만나보세요. 게임 상점에서 타이탄 빌리지, 보스 스왑, 타임 시프를 무료로 플레이하세요."
     />
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:title" content="Korea Up Close Studio" />
     <meta
       name="twitter:description"
-      content="1년 수익화 콘텐츠 파이프라인 · K-컬처 웹/앱 스튜디오 · 데일리 원샵"
+      content="Korea Up Close Studio의 콘텐츠와 모바일 앱, 데일리 원샵을 만나보세요. 게임 상점에서 타이탄 빌리지, 보스 스왑, 타임 시프를 무료로 플레이하세요."
     />
     <link
       rel="stylesheet"
@@ -55,6 +55,26 @@
         }
       }
     </style>
+  <style>
+#games{color:#f6f8ff;background:radial-gradient(ellipse at 86% 50%,#132442,transparent 65%),#0b0e14;border-top:1px solid #222e41;padding:clamp(48px,6vw,80px) 24px;word-break:keep-all}
+#games .shelf{max-width:72rem;margin:auto}
+#games .intro{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:14px;margin-bottom:32px}
+#games h2{font-weight:800;font-size:clamp(28px,4vw,40px);letter-spacing:-.045em;line-height:1.2;margin-top:8px}
+#games .g-note{color:#bfcadd;font-size:15px;line-height:1.65}
+#games .g-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+#games article{display:flex;flex-direction:column;border:1px solid #2c394d;background:#151e2e;border-radius:20px;overflow:hidden}
+#games .art{overflow:hidden;display:block;background:#0d1422}
+#games .art img{width:100%;height:auto;display:block;aspect-ratio:1024/500;transition:transform .35s}
+#games .art:hover img{transform:scale(1.045)}
+#games .info{padding:clamp(16px,1.7vw,24px);display:flex;flex-direction:column;flex-grow:1}
+#games .genre{font-weight:700;color:var(--hue);font-size:13px;letter-spacing:.01em}
+#games h3{font-size:24px;letter-spacing:-.04em;font-weight:800;margin:6px 0 10px;line-height:1.4}
+#games .launch{display:flex;align-items:center;justify-content:center;gap:10px;text-decoration:none;background:var(--hue);color:#081528;font-weight:800;font-size:15px;min-height:48px;border-radius:12px;margin-top:auto}
+#games .launch:hover{filter:brightness(1.08)}
+#games a:focus-visible{outline:3px solid white;outline-offset:-4px}
+#games .sub{color:#a5b6ce;line-height:1.7;font-size:13px;margin-top:20px}
+@media(max-width:880px){#games .g-grid{grid-template-columns:1fr}#games .shelf{max-width:530px}#games .info{padding:20px}#games{padding-inline:18px}}
+</style>
   </head>
   <body class="bg-[#F8F9FA] text-[#111318] antialiased selection:bg-[#1E40AF] selection:text-white">
     <div class="min-h-screen flex flex-col">
@@ -68,9 +88,10 @@
             Korea Up Close Studio
           </a>
 
-          <nav aria-label="주 메뉴" class="hidden md:flex items-center gap-8 text-sm font-medium text-slate-600">
+          <nav aria-label="주 메뉴" class="hidden lg:flex items-center gap-5 text-sm font-medium text-slate-600">
             <a href="#pipeline" class="whitespace-nowrap shrink-0 py-1 hover:text-[#111318] underline-offset-4 hover:underline transition-colors">파이프라인</a>
             <a href="#studio" class="whitespace-nowrap shrink-0 py-1 hover:text-[#111318] underline-offset-4 hover:underline transition-colors">앱 스튜디오</a>
+            <a href="#games" class="whitespace-nowrap shrink-0 py-1 hover:text-[#111318] underline-offset-4 hover:underline transition-colors">게임 상점</a>
             <a href="#shop" class="whitespace-nowrap shrink-0 py-1 hover:text-[#111318] underline-offset-4 hover:underline transition-colors">데일리 원샵</a>
             <a href="#contact" class="whitespace-nowrap shrink-0 py-1 hover:text-[#111318] underline-offset-4 hover:underline transition-colors">오시는 길</a>
           </nav>
@@ -78,7 +99,7 @@
           <div class="flex items-center gap-3 shrink-0">
             <a
               href="#contact"
-              class="hidden md:inline-flex items-center justify-center px-4 py-2 text-sm font-semibold text-white bg-[#111318] hover:bg-[#1E40AF] rounded-lg transition-colors whitespace-nowrap shrink-0"
+              class="hidden lg:inline-flex items-center justify-center px-4 py-2 text-sm font-semibold text-white bg-[#111318] hover:bg-[#1E40AF] rounded-lg transition-colors whitespace-nowrap shrink-0"
             >
               비즈니스 문의
             </a>
@@ -87,7 +108,7 @@
               type="button"
               aria-expanded="false"
               aria-label="메뉴 열기"
-              class="md:hidden inline-flex items-center justify-center w-11 h-11 rounded-lg text-slate-700 hover:bg-slate-200/70 transition-colors"
+              class="lg:hidden inline-flex items-center justify-center w-11 h-11 rounded-lg text-slate-700 hover:bg-slate-200/70 transition-colors"
             >
               <svg id="menu-icon-open" class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
                 <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16" />
@@ -99,9 +120,10 @@
           </div>
         </div>
 
-        <nav id="mobile-menu" aria-label="모바일 메뉴" class="hidden md:hidden bg-white border-b border-slate-200 px-6 py-4 space-y-1">
+        <nav id="mobile-menu" aria-label="모바일 메뉴" class="hidden lg:hidden bg-white border-b border-slate-200 px-6 py-4 space-y-1">
           <a href="#pipeline" class="mobile-nav-link block py-2.5 text-sm font-semibold text-slate-700 hover:text-[#1E40AF]">파이프라인</a>
           <a href="#studio" class="mobile-nav-link block py-2.5 text-sm font-semibold text-slate-700 hover:text-[#1E40AF]">앱 스튜디오</a>
+          <a href="#games" class="mobile-nav-link block py-2.5 text-sm font-semibold text-slate-700 hover:text-[#1E40AF]">게임 상점</a>
           <a href="#shop" class="mobile-nav-link block py-2.5 text-sm font-semibold text-slate-700 hover:text-[#1E40AF]">데일리 원샵</a>
           <a href="#contact" class="mobile-nav-link block py-2.5 text-sm font-semibold text-slate-700 hover:text-[#1E40AF]">오시는 길</a>
           <div class="pt-2 border-t border-slate-100">
@@ -127,14 +149,14 @@
                     style="font-size: clamp(2.25rem, 3.8vw, 3.35rem); text-wrap: balance;"
                   >
                     콘텐츠로 연결하고,<br />
-                    앱과 웹으로 구현하며,<br />
+                    앱과 게임으로 즐기고,<br />
                     커머스로 완성합니다.
                   </h1>
                   <p class="text-base md:text-lg text-slate-600 leading-relaxed max-w-xl mb-8">
                     블로그·뉴스레터·숏폼을 잇는 <strong class="font-semibold text-[#111318]">1년 수익화 파이프라인</strong>,
                     전 세계 K-컬처 팬을 위한 무료 오프라인 앱
                     <strong class="font-semibold text-[#111318]">코리아 파켓 &amp; 케이드라마 프렌드</strong>,
-                    그리고 실용적인 라이프스타일을 제안하는 <strong class="font-semibold text-[#111318]">데일리 원샵</strong>의 공식 스튜디오 허브입니다.
+                    설치 없이 즐기는 <strong class="font-semibold text-[#111318]">게임 상점</strong>, 그리고 <strong class="font-semibold text-[#111318]">데일리 원샵</strong>의 공식 스튜디오 허브입니다.
                   </p>
                 </div>
 
@@ -143,15 +165,16 @@
                     href="#pipeline"
                     class="inline-flex items-center gap-2 px-6 py-3 rounded-lg bg-[#111318] text-white text-sm font-semibold hover:bg-[#1E40AF] transition-colors whitespace-nowrap shrink-0"
                   >
-                    <span>파이프라인 탐색하기</span>
+                    <span>콘텐츠 보기</span>
                     <span aria-hidden="true">&rarr;</span>
                   </a>
                   <a
                     href="#studio"
                     class="inline-flex items-center px-5 py-3 rounded-lg border border-slate-300 bg-white text-slate-800 text-sm font-semibold hover:border-slate-400 hover:bg-slate-50 transition-colors whitespace-nowrap shrink-0"
                   >
-                    웹·앱 프로덕트 보기
+                    앱 보기
                   </a>
+                  <a href="#games" class="inline-flex items-center gap-2 px-5 py-3 rounded-lg bg-[#1E40AF] text-white text-sm font-semibold hover:bg-blue-900 transition-colors">게임 상점 <span aria-hidden="true">↓</span></a>
                 </div>
               </div>
 
@@ -193,10 +216,10 @@
               <a href="#studio" class="group p-5 hover:bg-slate-50 transition-colors">
                 <div class="flex items-center justify-between text-xs text-slate-500 mb-1.5">
                   <span>Axis 02 · App &amp; Web</span>
-                  <span class="font-mono tabular-nums">Google Play</span>
+                  <span class="font-mono tabular-nums">Apps</span>
                 </div>
-                <p class="text-base font-bold text-[#111318] group-hover:text-[#1E40AF] transition-colors">K-컬처 무료 앱 2종</p>
-                <p class="text-xs text-slate-500 mt-1">코리아 파켓 · 케이드라마 프렌드</p>
+                <p class="text-base font-bold text-[#111318] group-hover:text-[#1E40AF] transition-colors">모바일 앱 5종</p>
+                <p class="text-xs text-slate-500 mt-1">여행 · 문화 · 수면 · 정리 · 영상</p>
               </a>
 
               <a href="#pipeline" class="group p-5 hover:bg-slate-50 transition-colors">
@@ -210,7 +233,7 @@
 
               <a href="#shop" class="group p-5 hover:bg-slate-50 transition-colors">
                 <div class="flex items-center justify-between text-xs text-slate-500 mb-1.5">
-                  <span>Axis 03 · Commerce</span>
+                  <span>Axis 04 · Commerce</span>
                   <span class="font-mono tabular-nums">Naver Store</span>
                 </div>
                 <p class="text-base font-bold text-[#111318] group-hover:text-[#1E40AF] transition-colors">데일리 원샵</p>
@@ -268,7 +291,7 @@
 
             <!-- 채널 필터 탭 -->
             <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 mb-8 pb-4 border-b border-slate-200">
-              <div role="tablist" aria-label="콘텐츠 채널 분류" class="inline-flex items-center gap-1 p-1 bg-slate-100 rounded-lg self-start">
+              <div role="tablist" aria-label="콘텐츠 채널 분류" class="inline-flex flex-wrap max-w-full items-center gap-1 p-1 bg-slate-100 rounded-lg self-start">
                 <button type="button" data-filter="all" class="filter-btn px-3.5 py-2 text-xs font-semibold rounded-md bg-white text-[#111318] shadow-xs whitespace-nowrap shrink-0">
                   전체 채널 <span class="font-mono tabular-nums text-slate-400 ml-0.5">8</span>
                 </button>
@@ -792,12 +815,50 @@
           </div>
         </section>
 
+        <section id="games" aria-labelledby="games-heading">
+  <div class="shelf">
+    <div class="intro">
+      <div><p style="color:#65cffe;font-weight:700;font-size:14px">03. Game Store</p><h2 id="games-heading">게임 상점</h2></div>
+      <p class="g-note">휴대폰과 PC에서 설치 없이 무료로 즐기세요.</p>
+    </div>
+    <div class="g-grid">
+      <article style="--hue:#84efd2">
+        <a class="art" href="./play/titan-village.html" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><img src="./covers/titan-village.webp" width="820" height="400" loading="lazy" alt="" /></a>
+        <div class="info">
+          <p class="genre">마을 경영 &nbsp;·&nbsp; 12개 섬</p>
+          <h3>타이탄 빌리지</h3>
+          <p class="g-note" style="margin-bottom:24px">거북 모루의 등에 풍차와 등대를 지으세요. 해룡을 막아 내며 잃어버린 고향을 찾아 떠납니다.</p>
+          <a class="launch" href="./play/titan-village.html" target="_blank" rel="noopener" aria-label="타이탄 빌리지 무료 플레이, 새 탭"><svg width="12" height="14" viewBox="0 0 12 14" fill="currentColor" aria-hidden="true"><path d="M1 1.2q0-1.1 1-.6l9.4 5.8q1 .6 0 1.2L2 13.4q-1 .5-1-.6z"/></svg>무료 플레이</a>
+        </div>
+      </article>
+      <article style="--hue:#ffac83">
+        <a class="art" href="./play/boss-swap.html" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><img src="./covers/boss-swap.webp" width="820" height="400" loading="lazy" alt="" /></a>
+        <div class="info">
+          <p class="genre">로봇 액션 &nbsp;·&nbsp; 보스 9기</p>
+          <h3>보스 스왑</h3>
+          <p class="g-note" style="margin-bottom:24px">레이저가 발사되기 직전, 보스의 팔을 내 무기와 바꾸세요. 한 번의 교환으로 전세가 뒤집힙니다.</p>
+          <a class="launch" href="./play/boss-swap.html" target="_blank" rel="noopener" aria-label="보스 스왑 무료 플레이, 새 탭"><svg width="12" height="14" viewBox="0 0 12 14" fill="currentColor" aria-hidden="true"><path d="M1 1.2q0-1.1 1-.6l9.4 5.8q1 .6 0 1.2L2 13.4q-1 .5-1-.6z"/></svg>무료 플레이</a>
+        </div>
+      </article>
+      <article style="--hue:#99c9ff">
+        <a class="art" href="./play/time-thief.html" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><img src="./covers/time-thief.webp" width="820" height="400" loading="lazy" alt="" /></a>
+        <div class="info">
+          <p class="genre">시간 퍼즐 &nbsp;·&nbsp; 24개 스테이지</p>
+          <h3>타임 시프</h3>
+          <p class="g-note" style="margin-bottom:24px">배에서 3초를 빌려 버스에 건네 보세요. 다리가 열리는 순간에 맞춰 모두를 무사히 통과시키세요.</p>
+          <a class="launch" href="./play/time-thief.html" target="_blank" rel="noopener" aria-label="타임 시프 무료 플레이, 새 탭"><svg width="12" height="14" viewBox="0 0 12 14" fill="currentColor" aria-hidden="true"><path d="M1 1.2q0-1.1 1-.6l9.4 5.8q1 .6 0 1.2L2 13.4q-1 .5-1-.6z"/></svg>무료 플레이</a>
+        </div>
+      </article>
+    </div>
+    <p class="sub">게임은 새 탭에서 열립니다. 진행 기록은 현재 브라우저에 저장되며, 사이트 데이터를 지우면 사라질 수 있습니다.</p>
+  </div>
+</section>
         <!-- [축 3] 데일리 원샵 (쇼핑몰 커머스) -->
         <section id="shop" class="py-20 px-6 bg-[#F8F9FA] border-t border-slate-200">
           <div class="max-w-6xl mx-auto">
             <div class="flex flex-col md:flex-row md:items-end justify-between mb-12 gap-5">
               <div>
-                <p class="text-sm font-semibold text-[#1E40AF] mb-2">03. Commerce Curation</p>
+                <p class="text-sm font-semibold text-[#1E40AF] mb-2">04. Commerce Curation</p>
                 <h2 class="text-2xl md:text-4xl font-extrabold tracking-tight text-[#111318]" style="text-wrap: balance;">
                   데일리 원샵 (Daily One Shop)
                 </h2>
@@ -1005,11 +1066,12 @@
           <div class="pt-8 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4 text-xs text-slate-500">
             <div>
               <p class="font-semibold text-[#111318]">Korea Up Close Studio (Daily One Hub)</p>
-              <p class="mt-1">&copy; <span id="current-year"></span> Korea Up Close Studio · Korea Pocket · K-Drama Friend · Rain Island · ShotClean · BeforeShot · Daily One Shop.</p>
+              <p class="mt-1">&copy; <span id="current-year"></span> Korea Up Close Studio · Korea Pocket · K-Drama Friend · Rain Island · ShotClean · BeforeShot · Game Store · Daily One Shop.</p>
             </div>
             <div class="flex flex-wrap items-center gap-5">
               <a href="#pipeline" class="hover:text-[#111318]">파이프라인</a>
               <a href="#studio" class="hover:text-[#111318]">앱 스튜디오</a>
+              <a href="#games" class="hover:text-[#111318]">게임 상점</a>
               <a href="#shop" class="hover:text-[#111318]">데일리 원샵</a>
             </div>
           </div>
